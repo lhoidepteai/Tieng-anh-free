@@ -1,0 +1,47 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Trắc nghiệm từ vựng Việt – Anh</title>
+<style>:root{--bg:#eef4f1;--c:#fff;--t:#14312b;--a:#0f766e;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1c19;--c:#182b27;--t:#e4f2ee;--a:#5eead4}}
+body{margin:0;background:var(--bg);color:var(--t);font:17px/1.5 system-ui,sans-serif}main{max-width:480px;margin:auto;padding:18px}
+h1{font-size:1.25rem}#q{font:700 2rem/1.3 Georgia,serif;margin:28px 0;border-left:6px solid var(--a);padding-left:14px}
+button,select{font:inherit;color:var(--t);background:var(--c);border:2px solid transparent;border-radius:10px;padding:12px}
+.o{display:block;width:100%;margin:10px 0;text-align:left}button:focus-visible{outline:3px solid var(--a)}
+.ok{border-color:#16a34a;background:#16a34a33}.no{border-color:#dc2626;background:#dc262633}.o{animation:in .3s both;transition:transform .1s}.o:nth-child(2){animation-delay:.06s}.o:nth-child(3){animation-delay:.12s}.o:nth-child(4){animation-delay:.18s}.o:active{transform:scale(.95)}
+.o.ok{animation:pop .4s}.o.no{animation:shake .4s}#q{animation:in .35s}#k{font-size:1.4rem;font-weight:800;color:var(--a);min-height:2em}#k.go{animation:pop .5s}
+.p{position:fixed;width:9px;height:14px;pointer-events:none}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}@keyframes pop{50%{transform:scale(1.08)}}@keyframes shake{25%,75%{transform:translateX(-10px)}50%{transform:translateX(10px)}}</style>
+<main><h1>Chọn đáp án đúng</h1>
+<select id="t"><option value="">Nghĩa của từ</option><option value="syn">Đồng nghĩa</option><option value="ant">Trái nghĩa</option><option value="pv">Phrasal verb</option></select> <select id="l"><option value="">Tất cả trình độ</option><option>A1</option><option>A2</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option></select>
+<p id="s"></p><div id="q"></div><div id="a"></div><button id="n">Câu tiếp</button>
+<p><label>Nạp thêm file JSON: <input type="file" id="f" accept=".json"></label></p></main>
+<script>let P=[],W=[],bag=[],right=0,total=0,done;
+const $=i=>document.getElementById(i),mix=a=>{for(let i=a.length-1;i>0;i--){let j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const md=()=>$('t').value,key=()=>md()=='syn'||md()=='ant'?md():'en';
+const pool=()=>(md()=='pv'?P:W.filter(w=>!$('l').value||w.level==$('l').value)).filter(w=>w[key()]);
+const stat=()=>$('s').textContent=`Đúng ${right}/${total}`+(total?` (${Math.round(right/total*100)}%)`:'');
+function next(){if(!bag.length)bag=mix(pool().slice());done=false;$('a').innerHTML='';if(!bag.length){$('q').textContent='Chưa có từ cho lựa chọn này';return}
+const w=bag.pop(),K=key(),all=(md()=='pv'?P:W).filter(x=>x[K]);$('q').textContent=K=='en'?w.vi:w.en+(K=='syn'?' (đồng nghĩa)':' (trái nghĩa)');
+const o=[w[K]];for(const x of mix(all.slice())){if(o.length>3)break;if(!o.includes(x[K])&&x.vi!=w.vi&&x[K]!=w.en)o.push(x[K])}
+mix(o).forEach(v=>{const b=document.createElement('button');b.className='o';b.textContent=v;b.dataset.ok=v===w[K]?1:'';
+b.onclick=()=>{if(done)return;done=true;total++;if(v===w[K])right++;else b.classList.add('no');$('a').querySelector('[data-ok="1"]').classList.add('ok');stat()};$('a').append(b)});stat()}
+function reset(){bag=[];right=total=0;next()}
+$('n').onclick=next;$('l').onchange=$('t').onchange=()=>next&&(bag=[],right=total=0,next());
+$('f').onchange=async e=>{try{const d=JSON.parse(await e.target.files[0].text()).filter(w=>w.en&&w.vi);const add=(L,n)=>{const m=new Map(L.map(w=>[w.en,w]));n.forEach(w=>m.set(w.en,{...m.get(w.en),...w}));return[...m.values()]};W=add(W,d.filter(w=>w.type!='pv'));P=add(P,d.filter(w=>w.type=='pv'));reset();alert(`Từ vựng: ${W.length}, phrasal verb: ${P.length}`)}catch{alert('File JSON không đúng định dạng')}};
+next();
+let streak=0,best=0,ac,tm,mute=false;
+function tone(f,t,type){if(mute)return;ac=ac||new(window.AudioContext||window.webkitAudioContext)();ac.resume();const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime+t;o.type=type||'triangle';o.frequency.value=f;g.gain.setValueAtTime(.2,s);g.gain.exponentialRampToValueAtTime(.001,s+.25);o.connect(g).connect(ac.destination);o.start(s);o.stop(s+.25)}
+function boom(n){for(let i=0;i<n;i++){const d=document.createElement('i');d.className='p';d.style.cssText=`left:50%;top:45%;background:hsl(${Math.random()*360} 90% 55%)`;document.body.append(d);d.animate([{transform:'none'},{transform:`translate(${(Math.random()-.5)*360}px,${(Math.random()-.3)*500}px) rotate(${Math.random()*720}deg)`,opacity:0}],{duration:900,easing:'cubic-bezier(.1,.7,.5,1)'}).onfinish=()=>d.remove()}}
+const k=document.createElement('div');k.id='k';$('s').after(k);
+const m=document.createElement('button');m.textContent='🔊 Âm thanh: bật';m.onclick=()=>{mute=!mute;m.textContent=mute?'🔇 Âm thanh: tắt':'🔊 Âm thanh: bật'};$('n').after(' ',m);
+$('a').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||$('a').dataset.q)return;$('a').dataset.q=1;
+if(b.dataset.ok){streak++;best=Math.max(best,streak);[523,659,784].forEach((f,i)=>tone(f*(1+Math.min(streak,10)*.05),i*.07));boom(Math.min(15+streak*5,70));navigator.vibrate&&navigator.vibrate(30);tm=setTimeout(()=>$('n').click(),900)}
+else{streak=0;tone(180,0,'sawtooth');tone(130,.12,'sawtooth');navigator.vibrate&&navigator.vibrate([60,40,60])}
+k.textContent=(streak>1?`🔥 Combo x${streak}`:streak?'Chính xác!':'Thử lại câu sau nhé')+` · Kỷ lục ${best}`;k.className='';void k.offsetWidth;k.className='go'});
+const nx=next;next=()=>{clearTimeout(tm);delete $('a').dataset.q;$('q').style.animation='none';void $('q').offsetWidth;$('q').style.animation='';nx()};$('n').onclick=()=>next();
+
+const info=document.createElement('p');$('s').before(info);
+const get=f=>fetch(f,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{const a=d.filter(w=>w.en&&w.vi);if(!a.length)throw 0;return a});
+Promise.allSettled([get('tu_vung_viet_anh.json'),get('phrasal_verbs.json')]).then(([a,b])=>{
+if(a.status=='fulfilled')W=a.value;if(b.status=='fulfilled')P=b.value;
+const bad=[a,b].some(r=>r.status!='fulfilled');
+info.textContent=`${W.length} từ · ${P.length} phrasal verb`+(bad?' (có file JSON không đọc được, hãy kiểm tra tên và cú pháp)':'');reset()});
+</script></html>

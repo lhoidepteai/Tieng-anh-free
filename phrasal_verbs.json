@@ -1,0 +1,1672 @@
+[
+ {
+  "en": "account for",
+  "vi": "giải thích, chiếm bao nhiêu %",
+  "type": "pv"
+ },
+ {
+  "en": "ask about",
+  "vi": "hỏi về",
+  "type": "pv"
+ },
+ {
+  "en": "ask after",
+  "vi": "hỏi thăm",
+  "type": "pv"
+ },
+ {
+  "en": "ask for",
+  "vi": "xin",
+  "type": "pv"
+ },
+ {
+  "en": "ask sb out",
+  "vi": "mời ai đó đi ăn/đi chơi",
+  "type": "pv"
+ },
+ {
+  "en": "break away",
+  "vi": "trốn thoát, thoát khỏi",
+  "type": "pv"
+ },
+ {
+  "en": "break down",
+  "vi": "hỏng hóc, sụp đổ, ngất xỉu",
+  "type": "pv"
+ },
+ {
+  "en": "break in",
+  "vi": "xông vào, ngắt lời, cắt ngang câu chuyện",
+  "type": "pv"
+ },
+ {
+  "en": "break off with sb",
+  "vi": "cắt đứt quan hệ với ai, tuyệt giao với ai",
+  "type": "pv"
+ },
+ {
+  "en": "break out",
+  "vi": "bùng nổ, bùng phát",
+  "type": "pv"
+ },
+ {
+  "en": "break up",
+  "vi": "chia lìa, chia ly, chia tay",
+  "type": "pv"
+ },
+ {
+  "en": "break into",
+  "vi": "đột nhập vào",
+  "type": "pv"
+ },
+ {
+  "en": "bring about",
+  "vi": "làm xảy ra, dẫn đến, gây ra",
+  "type": "pv"
+ },
+ {
+  "en": "bring back",
+  "vi": "đem trả lại, mang trả lại, gợi nhớ",
+  "type": "pv"
+ },
+ {
+  "en": "bring down",
+  "vi": "hạ xuống, làm tụt xuống",
+  "type": "pv"
+ },
+ {
+  "en": "bring forward",
+  "vi": "đưa ra, nêu ra, đề ra",
+  "type": "pv"
+ },
+ {
+  "en": "bring in",
+  "vi": "đưa vào, mang vào",
+  "type": "pv"
+ },
+ {
+  "en": "bring off",
+  "vi": "thành công",
+  "type": "pv"
+ },
+ {
+  "en": "bring on",
+  "vi": "dẫn đến, gây ra, làm cho phải bàn cãi",
+  "type": "pv"
+ },
+ {
+  "en": "bring out",
+  "vi": "đưa ra, làm nổi bật",
+  "type": "pv"
+ },
+ {
+  "en": "bring over",
+  "vi": "thuyết phục, làm cho thay đổi suy nghĩ",
+  "type": "pv"
+ },
+ {
+  "en": "bring round",
+  "vi": "làm cho tỉnh lại",
+  "type": "pv"
+ },
+ {
+  "en": "bring round to",
+  "vi": "làm cho thay đổi ý kiến theo",
+  "type": "pv"
+ },
+ {
+  "en": "bring through",
+  "vi": "giúp vượt qua khó khăn, hiểm nghèo",
+  "type": "pv"
+ },
+ {
+  "en": "blow about",
+  "vi": "lan truyền, tung ra",
+  "type": "pv"
+ },
+ {
+  "en": "blow down",
+  "vi": "thổi ngã, làm đổ rạp xuống",
+  "type": "pv"
+ },
+ {
+  "en": "blow in",
+  "vi": "thổi vào, đến bất chợt, đến thình lình",
+  "type": "pv"
+ },
+ {
+  "en": "blow off",
+  "vi": "thổi bay đi, làm xì hơi ra, tiêu phí, phung phí",
+  "type": "pv"
+ },
+ {
+  "en": "blow out",
+  "vi": "thổi tắt",
+  "type": "pv"
+ },
+ {
+  "en": "blow over",
+  "vi": "bỏ qua, quên đi",
+  "type": "pv"
+ },
+ {
+  "en": "blow up",
+  "vi": "bơm căng lên",
+  "type": "pv"
+ },
+ {
+  "en": "catch on",
+  "vi": "nổi tiếng, trở thành mốt, được ưa chuộng",
+  "type": "pv"
+ },
+ {
+  "en": "catch out",
+  "vi": "bất chợt bắt được ai đang làm gì",
+  "type": "pv"
+ },
+ {
+  "en": "catch up",
+  "vi": "đuổi kịp, bắt kịp",
+  "type": "pv"
+ },
+ {
+  "en": "call out",
+  "vi": "gọi to",
+  "type": "pv"
+ },
+ {
+  "en": "call on/upon",
+  "vi": "kêu gọi, yêu cầu, tạt qua thăm",
+  "type": "pv"
+ },
+ {
+  "en": "call for",
+  "vi": "gọi, tìm đến ai để lấy cái gì",
+  "type": "pv"
+ },
+ {
+  "en": "call at",
+  "vi": "dừng lại, đỗ lại, ghé thăm",
+  "type": "pv"
+ },
+ {
+  "en": "call in",
+  "vi": "mời đến, triệu đến",
+  "type": "pv"
+ },
+ {
+  "en": "call off",
+  "vi": "hoãn lại, đình lại",
+  "type": "pv"
+ },
+ {
+  "en": "call up",
+  "vi": "gọi tên, gọi điện, gọi dậy, gọi nhập ngũ",
+  "type": "pv"
+ },
+ {
+  "en": "come about",
+  "vi": "xảy ra, xảy đến",
+  "type": "pv"
+ },
+ {
+  "en": "come across",
+  "vi": "tình cờ gặp",
+  "type": "pv"
+ },
+ {
+  "en": "come after",
+  "vi": "theo sau, nối dõi, nối nghiệp, kế tục",
+  "type": "pv"
+ },
+ {
+  "en": "come against",
+  "vi": "đụng phải, va phải",
+  "type": "pv"
+ },
+ {
+  "en": "come apart",
+  "vi": "tách lìa ra, bung ra",
+  "type": "pv"
+ },
+ {
+  "en": "come at",
+  "vi": "nắm được, xông vào",
+  "type": "pv"
+ },
+ {
+  "en": "come away",
+  "vi": "đi xa, đi khỏi",
+  "type": "pv"
+ },
+ {
+  "en": "come back",
+  "vi": "quay trở lại",
+  "type": "pv"
+ },
+ {
+  "en": "come between",
+  "vi": "can thiệp vào, xen vào",
+  "type": "pv"
+ },
+ {
+  "en": "come by",
+  "vi": "đi qua, kiếm được, vớ được",
+  "type": "pv"
+ },
+ {
+  "en": "come down",
+  "vi": "sa sút, xuống dốc",
+  "type": "pv"
+ },
+ {
+  "en": "come down on/upon",
+  "vi": "mắng nhiếc, sỉ vả, trừng phạt",
+  "type": "pv"
+ },
+ {
+  "en": "come down with",
+  "vi": "mắc bệnh",
+  "type": "pv"
+ },
+ {
+  "en": "come in",
+  "vi": "đi vào",
+  "type": "pv"
+ },
+ {
+  "en": "come in for",
+  "vi": "có phần, nhận lấy",
+  "type": "pv"
+ },
+ {
+  "en": "come into",
+  "vi": "được hưởng, thừa kế",
+  "type": "pv"
+ },
+ {
+  "en": "come off",
+  "vi": "được thực hiện, được hoàn thành",
+  "type": "pv"
+ },
+ {
+  "en": "come on",
+  "vi": "đi tiếp, đi tới, tiến lên",
+  "type": "pv"
+ },
+ {
+  "en": "come out",
+  "vi": "lộ ra, xuất bản",
+  "type": "pv"
+ },
+ {
+  "en": "come over",
+  "vi": "trùm lên, bao trùm",
+  "type": "pv"
+ },
+ {
+  "en": "come round",
+  "vi": "hồi phục",
+  "type": "pv"
+ },
+ {
+  "en": "come up",
+  "vi": "xảy ra",
+  "type": "pv"
+ },
+ {
+  "en": "come up with",
+  "vi": "nảy ra, tìm ra ý tưởng",
+  "type": "pv"
+ },
+ {
+  "en": "come up to",
+  "vi": "đạt tới mong đợi",
+  "type": "pv"
+ },
+ {
+  "en": "cut away",
+  "vi": "cắt, chặt đi",
+  "type": "pv"
+ },
+ {
+  "en": "cut back",
+  "vi": "tỉa bớt, cắt bớt",
+  "type": "pv"
+ },
+ {
+  "en": "cut down",
+  "vi": "chặt, đốn",
+  "type": "pv"
+ },
+ {
+  "en": "cut in",
+  "vi": "nói xen vào, chen ngang",
+  "type": "pv"
+ },
+ {
+  "en": "cut off",
+  "vi": "cắt, cúp, ngừng hoạt động",
+  "type": "pv"
+ },
+ {
+  "en": "cut out",
+  "vi": "cắt ra, bớt ra",
+  "type": "pv"
+ },
+ {
+  "en": "cut up",
+  "vi": "chỉ trích gay gắt, phê bình nghiêm khắc",
+  "type": "pv"
+ },
+ {
+  "en": "cut down on",
+  "vi": "cắt giảm",
+  "type": "pv"
+ },
+ {
+  "en": "carry away",
+  "vi": "mang đi, cuốn đi, bị làm cho mê say",
+  "type": "pv"
+ },
+ {
+  "en": "carry off",
+  "vi": "chiếm đoạt, làm cho chấp nhận được, làm cho thông qua được",
+  "type": "pv"
+ },
+ {
+  "en": "carry on",
+  "vi": "tiếp tục",
+  "type": "pv"
+ },
+ {
+  "en": "carry out",
+  "vi": "thực hiện, tiến thành",
+  "type": "pv"
+ },
+ {
+  "en": "carry over",
+  "vi": "mang sang bên kia",
+  "type": "pv"
+ },
+ {
+  "en": "carry through",
+  "vi": "hoàn thành, vượt qua",
+  "type": "pv"
+ },
+ {
+  "en": "drop across",
+  "vi": "tình cờ, ngẫu nhiên gặp",
+  "type": "pv"
+ },
+ {
+  "en": "drop off",
+  "vi": "lần lượt bỏ đi",
+  "type": "pv"
+ },
+ {
+  "en": "drop in",
+  "vi": "tạt vào thăm, nhân tiện đi qua ghé vào thăm",
+  "type": "pv"
+ },
+ {
+  "en": "drop on",
+  "vi": "mắng nhiếc, sỉ vả, trừng phạt",
+  "type": "pv"
+ },
+ {
+  "en": "drop out",
+  "vi": "bỏ cuộc, bỏ giữa chừng",
+  "type": "pv"
+ },
+ {
+  "en": "die of",
+  "vi": "chết vì bệnh gì",
+  "type": "pv"
+ },
+ {
+  "en": "die for",
+  "vi": "hi sinh cho cái gì",
+  "type": "pv"
+ },
+ {
+  "en": "die down",
+  "vi": "chết dần, chết mòn",
+  "type": "pv"
+ },
+ {
+  "en": "die off",
+  "vi": "chết lần lượt",
+  "type": "pv"
+ },
+ {
+  "en": "die out",
+  "vi": "tuyệt chủng",
+  "type": "pv"
+ },
+ {
+  "en": "do away with",
+  "vi": "bãi bỏ, thủ tiêu",
+  "type": "pv"
+ },
+ {
+  "en": "do by",
+  "vi": "xử sự, đối xử",
+  "type": "pv"
+ },
+ {
+  "en": "do over",
+  "vi": "làm lại, bắt đầu lại",
+  "type": "pv"
+ },
+ {
+  "en": "do up",
+  "vi": "trang trí, sửa lại",
+  "type": "pv"
+ },
+ {
+  "en": "fall out of",
+  "vi": "rơi ra khỏi",
+  "type": "pv"
+ },
+ {
+  "en": "fall back",
+  "vi": "ngã ngửa, rút lui",
+  "type": "pv"
+ },
+ {
+  "en": "fall back on",
+  "vi": "phải cần đến, phải dùng đến",
+  "type": "pv"
+ },
+ {
+  "en": "fall behind",
+  "vi": "thụt lùi, tụt lại",
+  "type": "pv"
+ },
+ {
+  "en": "fall down",
+  "vi": "rơi xuống, thất bại",
+  "type": "pv"
+ },
+ {
+  "en": "fall for",
+  "vi": "mê tít, bị bịp, chơi xỏ",
+  "type": "pv"
+ },
+ {
+  "en": "fall in with",
+  "vi": "tán đồng theo quan điểm của ai",
+  "type": "pv"
+ },
+ {
+  "en": "fall off",
+  "vi": "giảm sút, suy đồi",
+  "type": "pv"
+ },
+ {
+  "en": "fall on",
+  "vi": "tấn công",
+  "type": "pv"
+ },
+ {
+  "en": "fall out",
+  "vi": "cãi nhau, bất hòa, xõa tóc",
+  "type": "pv"
+ },
+ {
+  "en": "fall over",
+  "vi": "ngã lộn nhào",
+  "type": "pv"
+ },
+ {
+  "en": "fall through",
+  "vi": "hỏng, dang dở, không đi đến kết quả nào",
+  "type": "pv"
+ },
+ {
+  "en": "fall to",
+  "vi": "bắt đầu",
+  "type": "pv"
+ },
+ {
+  "en": "fall under",
+  "vi": "được liệt vào, chịu ảnh hưởng của",
+  "type": "pv"
+ },
+ {
+  "en": "fill in",
+  "vi": "điền đầy đủ thông tin",
+  "type": "pv"
+ },
+ {
+  "en": "fill out",
+  "vi": "làm căng ra, làm to ra, mập ra",
+  "type": "pv"
+ },
+ {
+  "en": "fill up",
+  "vi": "đổ đầy, lấp đầy",
+  "type": "pv"
+ },
+ {
+  "en": "get across",
+  "vi": "giải thích rõ ràng",
+  "type": "pv"
+ },
+ {
+  "en": "get around",
+  "vi": "đi vòng qua",
+  "type": "pv"
+ },
+ {
+  "en": "get at",
+  "vi": "nắm được",
+  "type": "pv"
+ },
+ {
+  "en": "get away",
+  "vi": "đi khỏi, đi xa",
+  "type": "pv"
+ },
+ {
+  "en": "get back",
+  "vi": "lùi lại, trở lại",
+  "type": "pv"
+ },
+ {
+  "en": "get behind with st",
+  "vi": "chưa hoàn thành một việc gì đó",
+  "type": "pv"
+ },
+ {
+  "en": "get behind",
+  "vi": "ủng hộ",
+  "type": "pv"
+ },
+ {
+  "en": "get by",
+  "vi": "xoay sở để sống/làm một việc gì đó",
+  "type": "pv"
+ },
+ {
+  "en": "get down",
+  "vi": "đi xuống",
+  "type": "pv"
+ },
+ {
+  "en": "get on",
+  "vi": "đi lên, tiến bộ, lên xe",
+  "type": "pv"
+ },
+ {
+  "en": "get off",
+  "vi": "xuống xe",
+  "type": "pv"
+ },
+ {
+  "en": "get off with sb",
+  "vi": "làm thân, ve vãn ai",
+  "type": "pv"
+ },
+ {
+  "en": "get out",
+  "vi": "đi ra ngoài",
+  "type": "pv"
+ },
+ {
+  "en": "get over",
+  "vi": "vượt qua, khắc phục, khỏi",
+  "type": "pv"
+ },
+ {
+  "en": "get round",
+  "vi": "bình phục, khỏi",
+  "type": "pv"
+ },
+ {
+  "en": "get through",
+  "vi": "hoàn thành, làm xong",
+  "type": "pv"
+ },
+ {
+  "en": "get up",
+  "vi": "thức dậy",
+  "type": "pv"
+ },
+ {
+  "en": "get down to Ving",
+  "vi": "bắt đầu nghiêm túc làm gì",
+  "type": "pv"
+ },
+ {
+  "en": "give away",
+  "vi": "cho, trao, phát",
+  "type": "pv"
+ },
+ {
+  "en": "give back",
+  "vi": "hoàn lại, trả lại",
+  "type": "pv"
+ },
+ {
+  "en": "give in",
+  "vi": "nhượng bộ, chịu thua",
+  "type": "pv"
+ },
+ {
+  "en": "give off",
+  "vi": "tỏa ra, phát ra",
+  "type": "pv"
+ },
+ {
+  "en": "give out",
+  "vi": "chia, phân phối, cạn kiệt",
+  "type": "pv"
+ },
+ {
+  "en": "give over",
+  "vi": "thôi, chấm dứt, trao tay",
+  "type": "pv"
+ },
+ {
+  "en": "give up",
+  "vi": "từ bỏ",
+  "type": "pv"
+ },
+ {
+  "en": "go across",
+  "vi": "đi qua, băng qua",
+  "type": "pv"
+ },
+ {
+  "en": "go after",
+  "vi": "theo sau, tán tỉnh",
+  "type": "pv"
+ },
+ {
+  "en": "go against",
+  "vi": "làm trái ý muốn của ai",
+  "type": "pv"
+ },
+ {
+  "en": "go ahead",
+  "vi": "tiến lên, thăng tiến",
+  "type": "pv"
+ },
+ {
+  "en": "go along",
+  "vi": "tiến triển, tiếp tục",
+  "type": "pv"
+ },
+ {
+  "en": "go along with",
+  "vi": "đi cùng",
+  "type": "pv"
+ },
+ {
+  "en": "go away",
+  "vi": "đi xa",
+  "type": "pv"
+ },
+ {
+  "en": "go back",
+  "vi": "trở về",
+  "type": "pv"
+ },
+ {
+  "en": "go by",
+  "vi": "đi qua, trôi qua",
+  "type": "pv"
+ },
+ {
+  "en": "go in for",
+  "vi": "tham gia, ham, mê",
+  "type": "pv"
+ },
+ {
+  "en": "go into",
+  "vi": "xem xét, nghiên cứu",
+  "type": "pv"
+ },
+ {
+  "en": "go off",
+  "vi": "đổ chuông, nổ tung, thiu thối",
+  "type": "pv"
+ },
+ {
+  "en": "go out",
+  "vi": "mất điện, ra ngoài, đi chơi",
+  "type": "pv"
+ },
+ {
+  "en": "go over",
+  "vi": "ôn lại, xem lại, soát lại",
+  "type": "pv"
+ },
+ {
+  "en": "go through",
+  "vi": "xong, thành công, qua",
+  "type": "pv"
+ },
+ {
+  "en": "go up",
+  "vi": "tăng lên",
+  "type": "pv"
+ },
+ {
+  "en": "go down",
+  "vi": "giảm xuống",
+  "type": "pv"
+ },
+ {
+  "en": "go with",
+  "vi": "đi với",
+  "type": "pv"
+ },
+ {
+  "en": "hold back",
+  "vi": "ngăn lại",
+  "type": "pv"
+ },
+ {
+  "en": "hold down",
+  "vi": "giữ",
+  "type": "pv"
+ },
+ {
+  "en": "hold forth",
+  "vi": "đưa ra, nêu ra",
+  "type": "pv"
+ },
+ {
+  "en": "hold in",
+  "vi": "nén lại, kìm lại",
+  "type": "pv"
+ },
+ {
+  "en": "hold off",
+  "vi": "giữ không cho lại gần, nán lại",
+  "type": "pv"
+ },
+ {
+  "en": "hold on",
+  "vi": "nắm chặt, giữ chặt",
+  "type": "pv"
+ },
+ {
+  "en": "hold out",
+  "vi": "đưa ra",
+  "type": "pv"
+ },
+ {
+  "en": "hold over",
+  "vi": "đình lại, hoãn lại",
+  "type": "pv"
+ },
+ {
+  "en": "hold up",
+  "vi": "tắc nghẽn",
+  "type": "pv"
+ },
+ {
+  "en": "hang about",
+  "vi": "đi lang thang, đi la cà, sắp đến",
+  "type": "pv"
+ },
+ {
+  "en": "hang back",
+  "vi": "do dự, lưỡng lự",
+  "type": "pv"
+ },
+ {
+  "en": "hang behind",
+  "vi": "tụt lại đằng sau",
+  "type": "pv"
+ },
+ {
+  "en": "hang down",
+  "vi": "rủ xuống, xòa xuống",
+  "type": "pv"
+ },
+ {
+  "en": "hang on",
+  "vi": "dựa vào, bám vào",
+  "type": "pv"
+ },
+ {
+  "en": "hang out",
+  "vi": "đi lang thang, la cà",
+  "type": "pv"
+ },
+ {
+  "en": "hang up",
+  "vi": "treo lên",
+  "type": "pv"
+ },
+ {
+  "en": "keep away",
+  "vi": "để ra xa, cất đi",
+  "type": "pv"
+ },
+ {
+  "en": "keep back",
+  "vi": "giữ lại, cán lại, cầm lại",
+  "type": "pv"
+ },
+ {
+  "en": "keep down",
+  "vi": "nén lại",
+  "type": "pv"
+ },
+ {
+  "en": "keep from",
+  "vi": "nhịn, kiêng",
+  "type": "pv"
+ },
+ {
+  "en": "keep in with",
+  "vi": "thân thiện với ai",
+  "type": "pv"
+ },
+ {
+  "en": "keep up with",
+  "vi": "theo kịp, đuổi kịp",
+  "type": "pv"
+ },
+ {
+  "en": "keep off",
+  "vi": "tránh ra",
+  "type": "pv"
+ },
+ {
+  "en": "keep on",
+  "vi": "tiếp tục",
+  "type": "pv"
+ },
+ {
+  "en": "keep under",
+  "vi": "đè nén, thống trị",
+  "type": "pv"
+ },
+ {
+  "en": "keep up",
+  "vi": "giữ vững, giữ không cho đổ",
+  "type": "pv"
+ },
+ {
+  "en": "look about",
+  "vi": "đợi chờ",
+  "type": "pv"
+ },
+ {
+  "en": "look after",
+  "vi": "chăm sóc",
+  "type": "pv"
+ },
+ {
+  "en": "look at",
+  "vi": "ngắm nhìn",
+  "type": "pv"
+ },
+ {
+  "en": "look away",
+  "vi": "quay đi",
+  "type": "pv"
+ },
+ {
+  "en": "look back",
+  "vi": "quay lại, ngoái cổ lại",
+  "type": "pv"
+ },
+ {
+  "en": "look back upon",
+  "vi": "nhìn lại cái gì đã qua",
+  "type": "pv"
+ },
+ {
+  "en": "look down",
+  "vi": "nhìn xuống",
+  "type": "pv"
+ },
+ {
+  "en": "look down on",
+  "vi": "coi thường",
+  "type": "pv"
+ },
+ {
+  "en": "look up to",
+  "vi": "kính trọng",
+  "type": "pv"
+ },
+ {
+  "en": "look for",
+  "vi": "tìm kiếm",
+  "type": "pv"
+ },
+ {
+  "en": "look forward to",
+  "vi": "mong đợi",
+  "type": "pv"
+ },
+ {
+  "en": "look in",
+  "vi": "nhìn vào, ghé qua thăm",
+  "type": "pv"
+ },
+ {
+  "en": "look into",
+  "vi": "xem xét kĩ, nghiên cứu",
+  "type": "pv"
+ },
+ {
+  "en": "look on",
+  "vi": "đứng xem",
+  "type": "pv"
+ },
+ {
+  "en": "look out",
+  "vi": "để ý, coi chừng",
+  "type": "pv"
+ },
+ {
+  "en": "look out for st",
+  "vi": "chông chừng cái gì",
+  "type": "pv"
+ },
+ {
+  "en": "look over",
+  "vi": "xem xét, kiểm tra, tha thứ, bỏ qua",
+  "type": "pv"
+ },
+ {
+  "en": "look round",
+  "vi": "nhìn quanh",
+  "type": "pv"
+ },
+ {
+  "en": "look through",
+  "vi": "lờ đi, xem lướt qua",
+  "type": "pv"
+ },
+ {
+  "en": "look up",
+  "vi": "nhìn lên, tra cứu",
+  "type": "pv"
+ },
+ {
+  "en": "lay aside",
+  "vi": "gác sang một bên, không nghĩ tới",
+  "type": "pv"
+ },
+ {
+  "en": "lay down",
+  "vi": "để xuống, xác lập, đề ra",
+  "type": "pv"
+ },
+ {
+  "en": "lay for",
+  "vi": "nằm đợi",
+  "type": "pv"
+ },
+ {
+  "en": "lay in",
+  "vi": "dự trữ, để dành",
+  "type": "pv"
+ },
+ {
+  "en": "lay sb off",
+  "vi": "cho ai nghỉ việc",
+  "type": "pv"
+ },
+ {
+  "en": "lay on",
+  "vi": "đánh, giáng đòn",
+  "type": "pv"
+ },
+ {
+  "en": "lay out",
+  "vi": "sắp đặt, bố trí, đưa ra",
+  "type": "pv"
+ },
+ {
+  "en": "lay over",
+  "vi": "trải lên, phủ lên",
+  "type": "pv"
+ },
+ {
+  "en": "let by",
+  "vi": "để cho đi qua",
+  "type": "pv"
+ },
+ {
+  "en": "let down",
+  "vi": "làm cho ai đó thất vọng",
+  "type": "pv"
+ },
+ {
+  "en": "let in",
+  "vi": "cho vào",
+  "type": "pv"
+ },
+ {
+  "en": "let off",
+  "vi": "tha thứ",
+  "type": "pv"
+ },
+ {
+  "en": "let on",
+  "vi": "để lộ, tiết lộ",
+  "type": "pv"
+ },
+ {
+  "en": "let out",
+  "vi": "để cho đi ra, để cho chạy thoát",
+  "type": "pv"
+ },
+ {
+  "en": "let up",
+  "vi": "dịu, ngớt",
+  "type": "pv"
+ },
+ {
+  "en": "make after",
+  "vi": "theo đuổi",
+  "type": "pv"
+ },
+ {
+  "en": "make against",
+  "vi": "bất lợi, có hại cho",
+  "type": "pv"
+ },
+ {
+  "en": "make at",
+  "vi": "tiến tới, tấn công ai",
+  "type": "pv"
+ },
+ {
+  "en": "make away",
+  "vi": "vội vàng ra đi",
+  "type": "pv"
+ },
+ {
+  "en": "make away with",
+  "vi": "hủy hoại, thủ tiêu, giết",
+  "type": "pv"
+ },
+ {
+  "en": "make off",
+  "vi": "chuồn, cuốn gói",
+  "type": "pv"
+ },
+ {
+  "en": "make off with",
+  "vi": "ăn cắp",
+  "type": "pv"
+ },
+ {
+  "en": "make out",
+  "vi": "hiểu",
+  "type": "pv"
+ },
+ {
+  "en": "make over",
+  "vi": "chuyển, nhượng",
+  "type": "pv"
+ },
+ {
+  "en": "make up",
+  "vi": "trang điểm, bịa đặt, quyết định, làm hòa",
+  "type": "pv"
+ },
+ {
+  "en": "make for",
+  "vi": "tiến về hướng",
+  "type": "pv"
+ },
+ {
+  "en": "make up of",
+  "vi": "bao gồm",
+  "type": "pv"
+ },
+ {
+  "en": "make use of",
+  "vi": "lợi dụng",
+  "type": "pv"
+ },
+ {
+  "en": "make up for",
+  "vi": "bù lại",
+  "type": "pv"
+ },
+ {
+  "en": "pass away",
+  "vi": "qua đời",
+  "type": "pv"
+ },
+ {
+  "en": "pass sb/st by",
+  "vi": "lờ đi, làm ngơ",
+  "type": "pv"
+ },
+ {
+  "en": "pass for",
+  "vi": "được coi là, có tiếng là",
+  "type": "pv"
+ },
+ {
+  "en": "pass off",
+  "vi": "mất đi, biến mất (cảm giác)",
+  "type": "pv"
+ },
+ {
+  "en": "pass on",
+  "vi": "truyền lại",
+  "type": "pv"
+ },
+ {
+  "en": "pass out",
+  "vi": "mê man, bất tỉnh",
+  "type": "pv"
+ },
+ {
+  "en": "pass over",
+  "vi": "băng qua",
+  "type": "pv"
+ },
+ {
+  "en": "pass round",
+  "vi": "chuyền tay, chuyền theo vòng",
+  "type": "pv"
+ },
+ {
+  "en": "pass through",
+  "vi": "trải qua, kinh qua",
+  "type": "pv"
+ },
+ {
+  "en": "pass up",
+  "vi": "từ bỏ, khước từ",
+  "type": "pv"
+ },
+ {
+  "en": "pick at",
+  "vi": "chế nhạo, chế giễu, rầy la",
+  "type": "pv"
+ },
+ {
+  "en": "pick off",
+  "vi": "nhổ đi",
+  "type": "pv"
+ },
+ {
+  "en": "pick up",
+  "vi": "nhặt, đón",
+  "type": "pv"
+ },
+ {
+  "en": "put aside",
+  "vi": "để dành, gạt sang một bên",
+  "type": "pv"
+ },
+ {
+  "en": "put back",
+  "vi": "để lại (chỗ cũ)",
+  "type": "pv"
+ },
+ {
+  "en": "put by",
+  "vi": "lảng tránh",
+  "type": "pv"
+ },
+ {
+  "en": "put down",
+  "vi": "đặt xuống",
+  "type": "pv"
+ },
+ {
+  "en": "put in",
+  "vi": "đệ đơn",
+  "type": "pv"
+ },
+ {
+  "en": "put in for",
+  "vi": "đòi, yêu sách",
+  "type": "pv"
+ },
+ {
+  "en": "put off",
+  "vi": "hoãn",
+  "type": "pv"
+ },
+ {
+  "en": "put on",
+  "vi": "mặc(quần áo), đội(mũ), đi(giày)....",
+  "type": "pv"
+ },
+ {
+  "en": "put out",
+  "vi": "dập tắt",
+  "type": "pv"
+ },
+ {
+  "en": "put through",
+  "vi": "hoàn thành, xong xuôi",
+  "type": "pv"
+ },
+ {
+  "en": "put up",
+  "vi": "dựng lên",
+  "type": "pv"
+ },
+ {
+  "en": "put sb up",
+  "vi": "cho ai đó ở nhờ",
+  "type": "pv"
+ },
+ {
+  "en": "put up with",
+  "vi": "chịu đựng",
+  "type": "pv"
+ },
+ {
+  "en": "take after",
+  "vi": "giống",
+  "type": "pv"
+ },
+ {
+  "en": "take along",
+  "vi": "mang theo, đem theo",
+  "type": "pv"
+ },
+ {
+  "en": "take away",
+  "vi": "mang đi, lấy đi",
+  "type": "pv"
+ },
+ {
+  "en": "take back",
+  "vi": "lấy lại, mang về",
+  "type": "pv"
+ },
+ {
+  "en": "take down",
+  "vi": "tháo xuống, hạ xuống",
+  "type": "pv"
+ },
+ {
+  "en": "take in",
+  "vi": "hiểu, lừa gạt",
+  "type": "pv"
+ },
+ {
+  "en": "take off",
+  "vi": "cởi, cất cánh",
+  "type": "pv"
+ },
+ {
+  "en": "take on",
+  "vi": "đảm nhiệm, thuê mướn",
+  "type": "pv"
+ },
+ {
+  "en": "take out",
+  "vi": "nhổ (cây, răng), đổ (rác)",
+  "type": "pv"
+ },
+ {
+  "en": "take over",
+  "vi": "tiếp quản, kế tục",
+  "type": "pv"
+ },
+ {
+  "en": "take to",
+  "vi": "thích",
+  "type": "pv"
+ },
+ {
+  "en": "take up",
+  "vi": "tiếp tục một công việc bỏ dở",
+  "type": "pv"
+ },
+ {
+  "en": "turn away",
+  "vi": "ngoảnh mặt đi",
+  "type": "pv"
+ },
+ {
+  "en": "turn back",
+  "vi": "quay lại",
+  "type": "pv"
+ },
+ {
+  "en": "turn down",
+  "vi": "vặn nhỏ, từ chối",
+  "type": "pv"
+ },
+ {
+  "en": "turn into",
+  "vi": "biến thành",
+  "type": "pv"
+ },
+ {
+  "en": "turn off",
+  "vi": "tắt đi",
+  "type": "pv"
+ },
+ {
+  "en": "turn on",
+  "vi": "bật lên",
+  "type": "pv"
+ },
+ {
+  "en": "turn out",
+  "vi": "hóa ra",
+  "type": "pv"
+ },
+ {
+  "en": "turn over",
+  "vi": "lật, dở",
+  "type": "pv"
+ },
+ {
+  "en": "turn up",
+  "vi": "đến, xuất hiện",
+  "type": "pv"
+ },
+ {
+  "en": "try on",
+  "vi": "thử đồ",
+  "type": "pv"
+ },
+ {
+  "en": "try out",
+  "vi": "kiểm tra xem có hoạt động được hay không",
+  "type": "pv"
+ },
+ {
+  "en": "tell against",
+  "vi": "nói điều chống lại",
+  "type": "pv"
+ },
+ {
+  "en": "tell off",
+  "vi": "rầy, la mắng",
+  "type": "pv"
+ },
+ {
+  "en": "tell on",
+  "vi": "mách",
+  "type": "pv"
+ },
+ {
+  "en": "tell over",
+  "vi": "đếm",
+  "type": "pv"
+ },
+ {
+  "en": "see about",
+  "vi": "đảm đương",
+  "type": "pv"
+ },
+ {
+  "en": "see after",
+  "vi": "săn sóc, để ý tới",
+  "type": "pv"
+ },
+ {
+  "en": "see off",
+  "vi": "tiễn",
+  "type": "pv"
+ },
+ {
+  "en": "set against",
+  "vi": "so sánh, đối chiếu",
+  "type": "pv"
+ },
+ {
+  "en": "set apart",
+  "vi": "dành riêng ra",
+  "type": "pv"
+ },
+ {
+  "en": "set back",
+  "vi": "vặn chậm lại",
+  "type": "pv"
+ },
+ {
+  "en": "set down",
+  "vi": "ghi lại, chép lại",
+  "type": "pv"
+ },
+ {
+  "en": "set off/out",
+  "vi": "khởi hành",
+  "type": "pv"
+ },
+ {
+  "en": "set up",
+  "vi": "thành lập",
+  "type": "pv"
+ },
+ {
+  "en": "stay away",
+  "vi": "không đến, vắng mặt",
+  "type": "pv"
+ },
+ {
+  "en": "stay in",
+  "vi": "không ra ngoài",
+  "type": "pv"
+ },
+ {
+  "en": "stay out",
+  "vi": "ở ngoài, không về nhà",
+  "type": "pv"
+ },
+ {
+  "en": "stay on",
+  "vi": "ở lâu hơn dự định",
+  "type": "pv"
+ },
+ {
+  "en": "stay up",
+  "vi": "thức",
+  "type": "pv"
+ },
+ {
+  "en": "stand by",
+  "vi": "đứng cạnh",
+  "type": "pv"
+ },
+ {
+  "en": "stand for",
+  "vi": "viết tắt, tượng trưng cho",
+  "type": "pv"
+ },
+ {
+  "en": "stand in",
+  "vi": "đại diện cho",
+  "type": "pv"
+ },
+ {
+  "en": "stand in with",
+  "vi": "vào hùa, cấu kết với",
+  "type": "pv"
+ },
+ {
+  "en": "stand off",
+  "vi": "tránh xa, lảng xa",
+  "type": "pv"
+ },
+ {
+  "en": "stand on",
+  "vi": "giữ đúng, khăng khăng đòi",
+  "type": "pv"
+ },
+ {
+  "en": "stand out",
+  "vi": "nổi bật",
+  "type": "pv"
+ },
+ {
+  "en": "stand over",
+  "vi": "bị hoãn lại",
+  "type": "pv"
+ },
+ {
+  "en": "stand up",
+  "vi": "đứng dậy",
+  "type": "pv"
+ },
+ {
+  "en": "stand up for",
+  "vi": "về phe, ủng hộ",
+  "type": "pv"
+ },
+ {
+  "en": "stand up to",
+  "vi": "dũng cảm đương đầu",
+  "type": "pv"
+ },
+ {
+  "en": "run after",
+  "vi": "theo đuổi ai",
+  "type": "pv"
+ },
+ {
+  "en": "run against",
+  "vi": "đi ngược lại, chống đối, phản đối",
+  "type": "pv"
+ },
+ {
+  "en": "run along",
+  "vi": "rời đi, tránh ra xa",
+  "type": "pv"
+ },
+ {
+  "en": "run down",
+  "vi": "hao mòn, tiền tụy",
+  "type": "pv"
+ },
+ {
+  "en": "run out",
+  "vi": "cạn kiệt",
+  "type": "pv"
+ },
+ {
+  "en": "run out of",
+  "vi": "hết sạch cái gì",
+  "type": "pv"
+ },
+ {
+  "en": "run on",
+  "vi": "chạy bằng cái gì",
+  "type": "pv"
+ },
+ {
+  "en": "run over",
+  "vi": "cán lên, đè lên",
+  "type": "pv"
+ },
+ {
+  "en": "run through",
+  "vi": "tiêu xài phung phí",
+  "type": "pv"
+ },
+ {
+  "en": "watch after",
+  "vi": "dõi theo, nhìn theo",
+  "type": "pv"
+ },
+ {
+  "en": "watch for",
+  "vi": "chờ, đợi",
+  "type": "pv"
+ },
+ {
+  "en": "watch out",
+  "vi": "đề phòng, coi chừng",
+  "type": "pv"
+ },
+ {
+  "en": "watch over",
+  "vi": "trông nom, canh gác",
+  "type": "pv"
+ },
+ {
+  "en": "wear away",
+  "vi": "làm mòn dần, làm mất dần",
+  "type": "pv"
+ },
+ {
+  "en": "wear down",
+  "vi": "làm kiệt sức dần",
+  "type": "pv"
+ },
+ {
+  "en": "wear off",
+  "vi": "làm mòn mất",
+  "type": "pv"
+ },
+ {
+  "en": "wear out",
+  "vi": "làm rách, làm sờn, làm mệt lử",
+  "type": "pv"
+ },
+ {
+  "en": "wipe at",
+  "vi": "quật, giáng cho một đòn",
+  "type": "pv"
+ },
+ {
+  "en": "wipe away",
+  "vi": "tẩy, lau sạch",
+  "type": "pv"
+ },
+ {
+  "en": "wipe out",
+  "vi": "xóa sạch",
+  "type": "pv"
+ },
+ {
+  "en": "find out",
+  "vi": "tìm ra",
+  "type": "pv"
+ },
+ {
+  "en": "grow up",
+  "vi": "lớn lên",
+  "type": "pv"
+ },
+ {
+  "en": "point out",
+  "vi": "chỉ ra",
+  "type": "pv"
+ },
+ {
+  "en": "run into",
+  "vi": "tình cờ gặp",
+  "type": "pv"
+ },
+ {
+  "en": "show off",
+  "vi": "khoe khoang",
+  "type": "pv"
+ },
+ {
+  "en": "sort out",
+  "vi": "giải quyết ổn thỏa",
+  "type": "pv"
+ },
+ {
+  "en": "throw away",
+  "vi": "vứt đi",
+  "type": "pv"
+ },
+ {
+  "en": "work out",
+  "vi": "tập thể dục; tính ra",
+  "type": "pv"
+ }
+]

@@ -1,0 +1,3893 @@
+[
+ {
+  "en": "apple",
+  "vi": "quả táo",
+  "level": "A1"
+ },
+ {
+  "en": "water",
+  "vi": "nước",
+  "level": "A1"
+ },
+ {
+  "en": "bread",
+  "vi": "bánh mì",
+  "level": "A1"
+ },
+ {
+  "en": "rice",
+  "vi": "cơm, gạo",
+  "level": "A1"
+ },
+ {
+  "en": "milk",
+  "vi": "sữa",
+  "level": "A1"
+ },
+ {
+  "en": "egg",
+  "vi": "trứng",
+  "level": "A1"
+ },
+ {
+  "en": "fish",
+  "vi": "cá",
+  "level": "A1"
+ },
+ {
+  "en": "meat",
+  "vi": "thịt",
+  "level": "A1"
+ },
+ {
+  "en": "fruit",
+  "vi": "trái cây",
+  "level": "A1"
+ },
+ {
+  "en": "house",
+  "vi": "ngôi nhà",
+  "level": "A1"
+ },
+ {
+  "en": "room",
+  "vi": "căn phòng",
+  "level": "A1"
+ },
+ {
+  "en": "door",
+  "vi": "cửa ra vào",
+  "level": "A1"
+ },
+ {
+  "en": "window",
+  "vi": "cửa sổ",
+  "level": "A1"
+ },
+ {
+  "en": "table",
+  "vi": "cái bàn",
+  "level": "A1"
+ },
+ {
+  "en": "chair",
+  "vi": "cái ghế",
+  "level": "A1"
+ },
+ {
+  "en": "bed",
+  "vi": "giường",
+  "level": "A1"
+ },
+ {
+  "en": "kitchen",
+  "vi": "nhà bếp",
+  "level": "A1"
+ },
+ {
+  "en": "school",
+  "vi": "trường học",
+  "level": "A1"
+ },
+ {
+  "en": "teacher",
+  "vi": "giáo viên",
+  "level": "A1"
+ },
+ {
+  "en": "student",
+  "vi": "học sinh",
+  "level": "A1"
+ },
+ {
+  "en": "book",
+  "vi": "quyển sách",
+  "level": "A1"
+ },
+ {
+  "en": "pen",
+  "vi": "bút mực",
+  "level": "A1"
+ },
+ {
+  "en": "paper",
+  "vi": "giấy",
+  "level": "A1"
+ },
+ {
+  "en": "friend",
+  "vi": "bạn bè",
+  "level": "A1"
+ },
+ {
+  "en": "family",
+  "vi": "gia đình",
+  "level": "A1"
+ },
+ {
+  "en": "mother",
+  "vi": "mẹ",
+  "level": "A1"
+ },
+ {
+  "en": "father",
+  "vi": "bố",
+  "level": "A1"
+ },
+ {
+  "en": "sister",
+  "vi": "chị/em gái",
+  "level": "A1"
+ },
+ {
+  "en": "brother",
+  "vi": "anh/em trai",
+  "level": "A1"
+ },
+ {
+  "en": "child",
+  "vi": "đứa trẻ",
+  "level": "A1"
+ },
+ {
+  "en": "man",
+  "vi": "đàn ông",
+  "level": "A1"
+ },
+ {
+  "en": "woman",
+  "vi": "phụ nữ",
+  "level": "A1"
+ },
+ {
+  "en": "dog",
+  "vi": "con chó",
+  "level": "A1"
+ },
+ {
+  "en": "cat",
+  "vi": "con mèo",
+  "level": "A1"
+ },
+ {
+  "en": "bird",
+  "vi": "con chim",
+  "level": "A1"
+ },
+ {
+  "en": "tree",
+  "vi": "cái cây",
+  "level": "A1"
+ },
+ {
+  "en": "flower",
+  "vi": "bông hoa",
+  "level": "A1"
+ },
+ {
+  "en": "sun",
+  "vi": "mặt trời",
+  "level": "A1"
+ },
+ {
+  "en": "moon",
+  "vi": "mặt trăng",
+  "level": "A1"
+ },
+ {
+  "en": "rain",
+  "vi": "mưa",
+  "level": "A1"
+ },
+ {
+  "en": "day",
+  "vi": "ngày",
+  "level": "A1"
+ },
+ {
+  "en": "night",
+  "vi": "ban đêm",
+  "level": "A1"
+ },
+ {
+  "en": "morning",
+  "vi": "buổi sáng",
+  "level": "A1"
+ },
+ {
+  "en": "week",
+  "vi": "tuần",
+  "level": "A1"
+ },
+ {
+  "en": "month",
+  "vi": "tháng",
+  "level": "A1"
+ },
+ {
+  "en": "year",
+  "vi": "năm",
+  "level": "A1"
+ },
+ {
+  "en": "today",
+  "vi": "hôm nay",
+  "level": "A1"
+ },
+ {
+  "en": "tomorrow",
+  "vi": "ngày mai",
+  "level": "A1"
+ },
+ {
+  "en": "yesterday",
+  "vi": "hôm qua",
+  "level": "A1"
+ },
+ {
+  "en": "big",
+  "vi": "to lớn",
+  "level": "A1",
+  "syn": "large",
+  "ant": "small"
+ },
+ {
+  "en": "small",
+  "vi": "nhỏ",
+  "level": "A1",
+  "syn": "little",
+  "ant": "big"
+ },
+ {
+  "en": "new",
+  "vi": "mới",
+  "level": "A1",
+  "syn": "recent",
+  "ant": "old"
+ },
+ {
+  "en": "old",
+  "vi": "cũ; già",
+  "level": "A1"
+ },
+ {
+  "en": "good",
+  "vi": "tốt",
+  "level": "A1",
+  "syn": "fine",
+  "ant": "bad"
+ },
+ {
+  "en": "bad",
+  "vi": "xấu; tệ",
+  "level": "A1"
+ },
+ {
+  "en": "hot",
+  "vi": "nóng",
+  "level": "A1",
+  "ant": "cold"
+ },
+ {
+  "en": "cold",
+  "vi": "lạnh",
+  "level": "A1"
+ },
+ {
+  "en": "happy",
+  "vi": "vui vẻ",
+  "level": "A1",
+  "syn": "glad",
+  "ant": "sad"
+ },
+ {
+  "en": "sad",
+  "vi": "buồn",
+  "level": "A1",
+  "syn": "unhappy",
+  "ant": "happy"
+ },
+ {
+  "en": "long",
+  "vi": "dài",
+  "level": "A1",
+  "syn": "lengthy",
+  "ant": "short"
+ },
+ {
+  "en": "short",
+  "vi": "ngắn",
+  "level": "A1"
+ },
+ {
+  "en": "eat",
+  "vi": "ăn",
+  "level": "A1"
+ },
+ {
+  "en": "drink",
+  "vi": "uống",
+  "level": "A1"
+ },
+ {
+  "en": "sleep",
+  "vi": "ngủ",
+  "level": "A1"
+ },
+ {
+  "en": "go",
+  "vi": "đi",
+  "level": "A1"
+ },
+ {
+  "en": "come",
+  "vi": "đến",
+  "level": "A1"
+ },
+ {
+  "en": "run",
+  "vi": "chạy",
+  "level": "A1"
+ },
+ {
+  "en": "read",
+  "vi": "đọc",
+  "level": "A1"
+ },
+ {
+  "en": "write",
+  "vi": "viết",
+  "level": "A1"
+ },
+ {
+  "en": "speak",
+  "vi": "nói",
+  "level": "A1"
+ },
+ {
+  "en": "listen",
+  "vi": "nghe",
+  "level": "A1"
+ },
+ {
+  "en": "see",
+  "vi": "nhìn thấy",
+  "level": "A1"
+ },
+ {
+  "en": "buy",
+  "vi": "mua",
+  "level": "A1",
+  "syn": "purchase",
+  "ant": "sell"
+ },
+ {
+  "en": "sell",
+  "vi": "bán",
+  "level": "A1"
+ },
+ {
+  "en": "open",
+  "vi": "mở",
+  "level": "A1",
+  "ant": "close"
+ },
+ {
+  "en": "close",
+  "vi": "đóng",
+  "level": "A1"
+ },
+ {
+  "en": "work",
+  "vi": "làm việc",
+  "level": "A1"
+ },
+ {
+  "en": "play",
+  "vi": "chơi",
+  "level": "A1"
+ },
+ {
+  "en": "learn",
+  "vi": "học",
+  "level": "A1"
+ },
+ {
+  "en": "love",
+  "vi": "yêu",
+  "level": "A1"
+ },
+ {
+  "en": "like",
+  "vi": "thích",
+  "level": "A1"
+ },
+ {
+  "en": "money",
+  "vi": "tiền",
+  "level": "A1"
+ },
+ {
+  "en": "city",
+  "vi": "thành phố",
+  "level": "A1"
+ },
+ {
+  "en": "street",
+  "vi": "đường phố",
+  "level": "A1"
+ },
+ {
+  "en": "car",
+  "vi": "ô tô",
+  "level": "A1"
+ },
+ {
+  "en": "bus",
+  "vi": "xe buýt",
+  "level": "A1"
+ },
+ {
+  "en": "train",
+  "vi": "tàu hỏa",
+  "level": "A1"
+ },
+ {
+  "en": "head",
+  "vi": "cái đầu",
+  "level": "A1"
+ },
+ {
+  "en": "hand",
+  "vi": "bàn tay",
+  "level": "A1"
+ },
+ {
+  "en": "foot",
+  "vi": "bàn chân",
+  "level": "A1"
+ },
+ {
+  "en": "eye",
+  "vi": "mắt",
+  "level": "A1"
+ },
+ {
+  "en": "mouth",
+  "vi": "miệng",
+  "level": "A1"
+ },
+ {
+  "en": "airport",
+  "vi": "sân bay",
+  "level": "A2"
+ },
+ {
+  "en": "ticket",
+  "vi": "vé",
+  "level": "A2"
+ },
+ {
+  "en": "luggage",
+  "vi": "hành lý",
+  "level": "A2"
+ },
+ {
+  "en": "journey",
+  "vi": "chuyến đi",
+  "level": "A2"
+ },
+ {
+  "en": "holiday",
+  "vi": "kỳ nghỉ",
+  "level": "A2"
+ },
+ {
+  "en": "weather",
+  "vi": "thời tiết",
+  "level": "A2"
+ },
+ {
+  "en": "season",
+  "vi": "mùa",
+  "level": "A2"
+ },
+ {
+  "en": "island",
+  "vi": "hòn đảo",
+  "level": "A2"
+ },
+ {
+  "en": "mountain",
+  "vi": "núi",
+  "level": "A2"
+ },
+ {
+  "en": "river",
+  "vi": "sông",
+  "level": "A2"
+ },
+ {
+  "en": "forest",
+  "vi": "rừng",
+  "level": "A2"
+ },
+ {
+  "en": "village",
+  "vi": "ngôi làng",
+  "level": "A2"
+ },
+ {
+  "en": "neighbour",
+  "vi": "hàng xóm",
+  "level": "A2"
+ },
+ {
+  "en": "guest",
+  "vi": "khách mời",
+  "level": "A2"
+ },
+ {
+  "en": "doctor",
+  "vi": "bác sĩ",
+  "level": "A2"
+ },
+ {
+  "en": "nurse",
+  "vi": "y tá",
+  "level": "A2"
+ },
+ {
+  "en": "farmer",
+  "vi": "nông dân",
+  "level": "A2"
+ },
+ {
+  "en": "engineer",
+  "vi": "kỹ sư",
+  "level": "A2"
+ },
+ {
+  "en": "medicine",
+  "vi": "thuốc",
+  "level": "A2"
+ },
+ {
+  "en": "health",
+  "vi": "sức khỏe",
+  "level": "A2"
+ },
+ {
+  "en": "breakfast",
+  "vi": "bữa sáng",
+  "level": "A2"
+ },
+ {
+  "en": "dinner",
+  "vi": "bữa tối",
+  "level": "A2"
+ },
+ {
+  "en": "vegetable",
+  "vi": "rau củ",
+  "level": "A2"
+ },
+ {
+  "en": "price",
+  "vi": "giá cả",
+  "level": "A2"
+ },
+ {
+  "en": "market",
+  "vi": "chợ",
+  "level": "A2"
+ },
+ {
+  "en": "gift",
+  "vi": "món quà",
+  "level": "A2"
+ },
+ {
+  "en": "message",
+  "vi": "tin nhắn",
+  "level": "A2"
+ },
+ {
+  "en": "language",
+  "vi": "ngôn ngữ",
+  "level": "A2"
+ },
+ {
+  "en": "question",
+  "vi": "câu hỏi",
+  "level": "A2"
+ },
+ {
+  "en": "answer",
+  "vi": "câu trả lời",
+  "level": "A2"
+ },
+ {
+  "en": "story",
+  "vi": "câu chuyện",
+  "level": "A2"
+ },
+ {
+  "en": "dream",
+  "vi": "giấc mơ",
+  "level": "A2"
+ },
+ {
+  "en": "cheap",
+  "vi": "rẻ",
+  "level": "A2",
+  "syn": "inexpensive",
+  "ant": "expensive"
+ },
+ {
+  "en": "expensive",
+  "vi": "đắt",
+  "level": "A2"
+ },
+ {
+  "en": "quiet",
+  "vi": "yên tĩnh",
+  "level": "A2",
+  "syn": "silent",
+  "ant": "noisy"
+ },
+ {
+  "en": "noisy",
+  "vi": "ồn ào",
+  "level": "A2"
+ },
+ {
+  "en": "clean",
+  "vi": "sạch sẽ",
+  "level": "A2",
+  "syn": "spotless",
+  "ant": "dirty"
+ },
+ {
+  "en": "dirty",
+  "vi": "bẩn",
+  "level": "A2"
+ },
+ {
+  "en": "heavy",
+  "vi": "nặng",
+  "level": "A2",
+  "syn": "weighty",
+  "ant": "light"
+ },
+ {
+  "en": "light",
+  "vi": "nhẹ",
+  "level": "A2"
+ },
+ {
+  "en": "dangerous",
+  "vi": "nguy hiểm",
+  "level": "A2",
+  "syn": "risky",
+  "ant": "safe"
+ },
+ {
+  "en": "safe",
+  "vi": "an toàn",
+  "level": "A2"
+ },
+ {
+  "en": "busy",
+  "vi": "bận rộn",
+  "level": "A2"
+ },
+ {
+  "en": "tired",
+  "vi": "mệt mỏi",
+  "level": "A2"
+ },
+ {
+  "en": "hungry",
+  "vi": "đói",
+  "level": "A2"
+ },
+ {
+  "en": "thirsty",
+  "vi": "khát",
+  "level": "A2"
+ },
+ {
+  "en": "angry",
+  "vi": "tức giận",
+  "level": "A2",
+  "syn": "furious",
+  "ant": "calm"
+ },
+ {
+  "en": "afraid",
+  "vi": "sợ hãi",
+  "level": "A2"
+ },
+ {
+  "en": "borrow",
+  "vi": "mượn",
+  "level": "A2",
+  "ant": "lend"
+ },
+ {
+  "en": "lend",
+  "vi": "cho mượn",
+  "level": "A2"
+ },
+ {
+  "en": "arrive",
+  "vi": "đến nơi",
+  "level": "A2",
+  "syn": "reach",
+  "ant": "leave"
+ },
+ {
+  "en": "leave",
+  "vi": "rời đi",
+  "level": "A2"
+ },
+ {
+  "en": "travel",
+  "vi": "du lịch",
+  "level": "A2"
+ },
+ {
+  "en": "carry",
+  "vi": "mang, vác",
+  "level": "A2"
+ },
+ {
+  "en": "choose",
+  "vi": "lựa chọn",
+  "level": "A2",
+  "syn": "select",
+  "ant": "reject"
+ },
+ {
+  "en": "remember",
+  "vi": "nhớ",
+  "level": "A2",
+  "syn": "recall",
+  "ant": "forget"
+ },
+ {
+  "en": "forget",
+  "vi": "quên",
+  "level": "A2"
+ },
+ {
+  "en": "invite",
+  "vi": "mời",
+  "level": "A2"
+ },
+ {
+  "en": "visit",
+  "vi": "thăm",
+  "level": "A2"
+ },
+ {
+  "en": "wait",
+  "vi": "chờ đợi",
+  "level": "A2"
+ },
+ {
+  "en": "explain",
+  "vi": "giải thích",
+  "level": "A2"
+ },
+ {
+  "en": "repair",
+  "vi": "sửa chữa",
+  "level": "A2",
+  "syn": "fix",
+  "ant": "damage"
+ },
+ {
+  "en": "build",
+  "vi": "xây dựng",
+  "level": "A2"
+ },
+ {
+  "en": "decide",
+  "vi": "quyết định",
+  "level": "A2"
+ },
+ {
+  "en": "improve",
+  "vi": "cải thiện",
+  "level": "A2"
+ },
+ {
+  "en": "practise",
+  "vi": "luyện tập",
+  "level": "A2"
+ },
+ {
+  "en": "worry",
+  "vi": "lo lắng",
+  "level": "A2"
+ },
+ {
+  "en": "laugh",
+  "vi": "cười",
+  "level": "A2",
+  "syn": "chuckle",
+  "ant": "cry"
+ },
+ {
+  "en": "cry",
+  "vi": "khóc",
+  "level": "A2"
+ },
+ {
+  "en": "save",
+  "vi": "tiết kiệm; cứu",
+  "level": "A2"
+ },
+ {
+  "en": "achievement",
+  "vi": "thành tựu",
+  "level": "B1"
+ },
+ {
+  "en": "advantage",
+  "vi": "lợi thế",
+  "level": "B1",
+  "syn": "benefit",
+  "ant": "drawback"
+ },
+ {
+  "en": "advertisement",
+  "vi": "quảng cáo",
+  "level": "B1"
+ },
+ {
+  "en": "attitude",
+  "vi": "thái độ",
+  "level": "B1"
+ },
+ {
+  "en": "behaviour",
+  "vi": "hành vi",
+  "level": "B1"
+ },
+ {
+  "en": "benefit",
+  "vi": "lợi ích",
+  "level": "B1"
+ },
+ {
+  "en": "career",
+  "vi": "sự nghiệp",
+  "level": "B1"
+ },
+ {
+  "en": "challenge",
+  "vi": "thử thách",
+  "level": "B1"
+ },
+ {
+  "en": "community",
+  "vi": "cộng đồng",
+  "level": "B1"
+ },
+ {
+  "en": "competition",
+  "vi": "cuộc thi",
+  "level": "B1"
+ },
+ {
+  "en": "confidence",
+  "vi": "sự tự tin",
+  "level": "B1"
+ },
+ {
+  "en": "culture",
+  "vi": "văn hóa",
+  "level": "B1"
+ },
+ {
+  "en": "custom",
+  "vi": "phong tục",
+  "level": "B1"
+ },
+ {
+  "en": "customer",
+  "vi": "khách hàng",
+  "level": "B1"
+ },
+ {
+  "en": "damage",
+  "vi": "thiệt hại",
+  "level": "B1"
+ },
+ {
+  "en": "decision",
+  "vi": "quyết định",
+  "level": "B1"
+ },
+ {
+  "en": "development",
+  "vi": "sự phát triển",
+  "level": "B1"
+ },
+ {
+  "en": "disease",
+  "vi": "bệnh tật",
+  "level": "B1"
+ },
+ {
+  "en": "education",
+  "vi": "giáo dục",
+  "level": "B1"
+ },
+ {
+  "en": "environment",
+  "vi": "môi trường",
+  "level": "B1"
+ },
+ {
+  "en": "equipment",
+  "vi": "thiết bị",
+  "level": "B1"
+ },
+ {
+  "en": "experience",
+  "vi": "kinh nghiệm",
+  "level": "B1"
+ },
+ {
+  "en": "government",
+  "vi": "chính phủ",
+  "level": "B1"
+ },
+ {
+  "en": "habit",
+  "vi": "thói quen",
+  "level": "B1"
+ },
+ {
+  "en": "knowledge",
+  "vi": "kiến thức",
+  "level": "B1"
+ },
+ {
+  "en": "opportunity",
+  "vi": "cơ hội",
+  "level": "B1"
+ },
+ {
+  "en": "pollution",
+  "vi": "ô nhiễm",
+  "level": "B1"
+ },
+ {
+  "en": "relationship",
+  "vi": "mối quan hệ",
+  "level": "B1"
+ },
+ {
+  "en": "research",
+  "vi": "nghiên cứu",
+  "level": "B1"
+ },
+ {
+  "en": "salary",
+  "vi": "tiền lương",
+  "level": "B1"
+ },
+ {
+  "en": "society",
+  "vi": "xã hội",
+  "level": "B1"
+ },
+ {
+  "en": "solution",
+  "vi": "giải pháp",
+  "level": "B1"
+ },
+ {
+  "en": "success",
+  "vi": "thành công",
+  "level": "B1",
+  "syn": "triumph",
+  "ant": "failure"
+ },
+ {
+  "en": "technology",
+  "vi": "công nghệ",
+  "level": "B1"
+ },
+ {
+  "en": "tradition",
+  "vi": "truyền thống",
+  "level": "B1"
+ },
+ {
+  "en": "available",
+  "vi": "có sẵn",
+  "level": "B1"
+ },
+ {
+  "en": "comfortable",
+  "vi": "thoải mái",
+  "level": "B1"
+ },
+ {
+  "en": "curious",
+  "vi": "tò mò",
+  "level": "B1"
+ },
+ {
+  "en": "generous",
+  "vi": "hào phóng",
+  "level": "B1",
+  "syn": "charitable",
+  "ant": "mean"
+ },
+ {
+  "en": "patient",
+  "vi": "kiên nhẫn",
+  "level": "B1"
+ },
+ {
+  "en": "polite",
+  "vi": "lịch sự",
+  "level": "B1",
+  "syn": "courteous",
+  "ant": "rude"
+ },
+ {
+  "en": "rude",
+  "vi": "thô lỗ",
+  "level": "B1"
+ },
+ {
+  "en": "reliable",
+  "vi": "đáng tin cậy",
+  "level": "B1",
+  "syn": "dependable",
+  "ant": "unreliable"
+ },
+ {
+  "en": "ancient",
+  "vi": "cổ xưa",
+  "level": "B1",
+  "syn": "antique",
+  "ant": "modern"
+ },
+ {
+  "en": "modern",
+  "vi": "hiện đại",
+  "level": "B1"
+ },
+ {
+  "en": "necessary",
+  "vi": "cần thiết",
+  "level": "B1",
+  "syn": "essential",
+  "ant": "optional"
+ },
+ {
+  "en": "achieve",
+  "vi": "đạt được",
+  "level": "B1"
+ },
+ {
+  "en": "admire",
+  "vi": "ngưỡng mộ",
+  "level": "B1"
+ },
+ {
+  "en": "afford",
+  "vi": "đủ khả năng chi trả",
+  "level": "B1"
+ },
+ {
+  "en": "apologise",
+  "vi": "xin lỗi",
+  "level": "B1"
+ },
+ {
+  "en": "avoid",
+  "vi": "tránh né",
+  "level": "B1"
+ },
+ {
+  "en": "compare",
+  "vi": "so sánh",
+  "level": "B1"
+ },
+ {
+  "en": "complain",
+  "vi": "phàn nàn",
+  "level": "B1"
+ },
+ {
+  "en": "consider",
+  "vi": "cân nhắc",
+  "level": "B1"
+ },
+ {
+  "en": "deliver",
+  "vi": "giao hàng",
+  "level": "B1"
+ },
+ {
+  "en": "develop",
+  "vi": "phát triển",
+  "level": "B1"
+ },
+ {
+  "en": "discover",
+  "vi": "khám phá",
+  "level": "B1"
+ },
+ {
+  "en": "encourage",
+  "vi": "khuyến khích",
+  "level": "B1"
+ },
+ {
+  "en": "increase",
+  "vi": "tăng lên",
+  "level": "B1",
+  "syn": "rise",
+  "ant": "decrease"
+ },
+ {
+  "en": "reduce",
+  "vi": "giảm bớt",
+  "level": "B1",
+  "syn": "lessen",
+  "ant": "enlarge"
+ },
+ {
+  "en": "protect",
+  "vi": "bảo vệ",
+  "level": "B1",
+  "syn": "defend",
+  "ant": "attack"
+ },
+ {
+  "en": "provide",
+  "vi": "cung cấp",
+  "level": "B1",
+  "syn": "supply",
+  "ant": "withhold"
+ },
+ {
+  "en": "recommend",
+  "vi": "giới thiệu, đề xuất",
+  "level": "B1"
+ },
+ {
+  "en": "refuse",
+  "vi": "từ chối",
+  "level": "B1",
+  "syn": "decline",
+  "ant": "accept"
+ },
+ {
+  "en": "suggest",
+  "vi": "gợi ý",
+  "level": "B1"
+ },
+ {
+  "en": "survive",
+  "vi": "sống sót",
+  "level": "B1"
+ },
+ {
+  "en": "abandon",
+  "vi": "từ bỏ",
+  "level": "B2",
+  "syn": "desert",
+  "ant": "retain"
+ },
+ {
+  "en": "accommodate",
+  "vi": "cung cấp chỗ ở",
+  "level": "B2"
+ },
+ {
+  "en": "accurate",
+  "vi": "chính xác",
+  "level": "B2",
+  "syn": "precise",
+  "ant": "inexact"
+ },
+ {
+  "en": "acknowledge",
+  "vi": "thừa nhận",
+  "level": "B2"
+ },
+ {
+  "en": "acquire",
+  "vi": "thu được",
+  "level": "B2"
+ },
+ {
+  "en": "adequate",
+  "vi": "đầy đủ, thỏa đáng",
+  "level": "B2",
+  "syn": "sufficient",
+  "ant": "insufficient"
+ },
+ {
+  "en": "alternative",
+  "vi": "phương án thay thế",
+  "level": "B2"
+ },
+ {
+  "en": "ambitious",
+  "vi": "tham vọng",
+  "level": "B2"
+ },
+ {
+  "en": "analyse",
+  "vi": "phân tích",
+  "level": "B2"
+ },
+ {
+  "en": "anticipate",
+  "vi": "dự đoán trước",
+  "level": "B2"
+ },
+ {
+  "en": "appropriate",
+  "vi": "phù hợp",
+  "level": "B2"
+ },
+ {
+  "en": "assess",
+  "vi": "đánh giá",
+  "level": "B2"
+ },
+ {
+  "en": "assumption",
+  "vi": "giả định",
+  "level": "B2"
+ },
+ {
+  "en": "awareness",
+  "vi": "nhận thức",
+  "level": "B2"
+ },
+ {
+  "en": "barrier",
+  "vi": "rào cản",
+  "level": "B2"
+ },
+ {
+  "en": "bias",
+  "vi": "thành kiến",
+  "level": "B2"
+ },
+ {
+  "en": "capacity",
+  "vi": "sức chứa; năng lực",
+  "level": "B2"
+ },
+ {
+  "en": "circumstance",
+  "vi": "hoàn cảnh",
+  "level": "B2"
+ },
+ {
+  "en": "commitment",
+  "vi": "sự cam kết",
+  "level": "B2"
+ },
+ {
+  "en": "compensate",
+  "vi": "bồi thường",
+  "level": "B2"
+ },
+ {
+  "en": "complex",
+  "vi": "phức tạp",
+  "level": "B2",
+  "syn": "complicated",
+  "ant": "simple"
+ },
+ {
+  "en": "concentrate",
+  "vi": "tập trung",
+  "level": "B2"
+ },
+ {
+  "en": "consequence",
+  "vi": "hậu quả",
+  "level": "B2"
+ },
+ {
+  "en": "considerable",
+  "vi": "đáng kể",
+  "level": "B2"
+ },
+ {
+  "en": "consistent",
+  "vi": "nhất quán",
+  "level": "B2"
+ },
+ {
+  "en": "consumption",
+  "vi": "sự tiêu thụ",
+  "level": "B2"
+ },
+ {
+  "en": "contemporary",
+  "vi": "đương đại",
+  "level": "B2"
+ },
+ {
+  "en": "contribute",
+  "vi": "đóng góp",
+  "level": "B2"
+ },
+ {
+  "en": "controversial",
+  "vi": "gây tranh cãi",
+  "level": "B2"
+ },
+ {
+  "en": "crucial",
+  "vi": "then chốt",
+  "level": "B2",
+  "syn": "vital",
+  "ant": "trivial"
+ },
+ {
+  "en": "decline",
+  "vi": "suy giảm",
+  "level": "B2"
+ },
+ {
+  "en": "dedicate",
+  "vi": "cống hiến",
+  "level": "B2"
+ },
+ {
+  "en": "deliberately",
+  "vi": "một cách cố ý",
+  "level": "B2"
+ },
+ {
+  "en": "demonstrate",
+  "vi": "chứng minh",
+  "level": "B2"
+ },
+ {
+  "en": "distinguish",
+  "vi": "phân biệt",
+  "level": "B2"
+ },
+ {
+  "en": "diverse",
+  "vi": "đa dạng",
+  "level": "B2",
+  "syn": "varied",
+  "ant": "uniform"
+ },
+ {
+  "en": "eliminate",
+  "vi": "loại bỏ",
+  "level": "B2",
+  "syn": "remove",
+  "ant": "add"
+ },
+ {
+  "en": "emerge",
+  "vi": "nổi lên",
+  "level": "B2"
+ },
+ {
+  "en": "emphasis",
+  "vi": "sự nhấn mạnh",
+  "level": "B2"
+ },
+ {
+  "en": "enhance",
+  "vi": "nâng cao",
+  "level": "B2",
+  "syn": "improve",
+  "ant": "worsen"
+ },
+ {
+  "en": "estimate",
+  "vi": "ước tính",
+  "level": "B2"
+ },
+ {
+  "en": "evaluate",
+  "vi": "thẩm định",
+  "level": "B2"
+ },
+ {
+  "en": "evidence",
+  "vi": "bằng chứng",
+  "level": "B2"
+ },
+ {
+  "en": "exaggerate",
+  "vi": "phóng đại",
+  "level": "B2"
+ },
+ {
+  "en": "flexible",
+  "vi": "linh hoạt",
+  "level": "B2",
+  "syn": "adaptable",
+  "ant": "rigid"
+ },
+ {
+  "en": "fundamental",
+  "vi": "cơ bản",
+  "level": "B2"
+ },
+ {
+  "en": "generate",
+  "vi": "tạo ra",
+  "level": "B2"
+ },
+ {
+  "en": "guarantee",
+  "vi": "bảo đảm",
+  "level": "B2"
+ },
+ {
+  "en": "hesitate",
+  "vi": "do dự",
+  "level": "B2",
+  "syn": "waver",
+  "ant": "proceed"
+ },
+ {
+  "en": "implement",
+  "vi": "thực thi",
+  "level": "B2"
+ },
+ {
+  "en": "inevitable",
+  "vi": "không thể tránh khỏi",
+  "level": "B2"
+ },
+ {
+  "en": "influence",
+  "vi": "ảnh hưởng",
+  "level": "B2"
+ },
+ {
+  "en": "investigate",
+  "vi": "điều tra",
+  "level": "B2"
+ },
+ {
+  "en": "justify",
+  "vi": "biện minh",
+  "level": "B2"
+ },
+ {
+  "en": "maintain",
+  "vi": "duy trì",
+  "level": "B2"
+ },
+ {
+  "en": "negotiate",
+  "vi": "đàm phán",
+  "level": "B2"
+ },
+ {
+  "en": "obstacle",
+  "vi": "trở ngại",
+  "level": "B2"
+ },
+ {
+  "en": "perceive",
+  "vi": "nhận thấy",
+  "level": "B2"
+ },
+ {
+  "en": "potential",
+  "vi": "tiềm năng",
+  "level": "B2"
+ },
+ {
+  "en": "priority",
+  "vi": "ưu tiên",
+  "level": "B2"
+ },
+ {
+  "en": "reluctant",
+  "vi": "miễn cưỡng",
+  "level": "B2",
+  "syn": "unwilling",
+  "ant": "eager"
+ },
+ {
+  "en": "resolve",
+  "vi": "giải quyết",
+  "level": "B2"
+ },
+ {
+  "en": "significant",
+  "vi": "quan trọng",
+  "level": "B2",
+  "syn": "notable",
+  "ant": "negligible"
+ },
+ {
+  "en": "sustainable",
+  "vi": "bền vững",
+  "level": "B2"
+ },
+ {
+  "en": "thorough",
+  "vi": "kỹ lưỡng",
+  "level": "B2",
+  "syn": "meticulous",
+  "ant": "superficial"
+ },
+ {
+  "en": "tolerate",
+  "vi": "chịu đựng",
+  "level": "B2"
+ },
+ {
+  "en": "transform",
+  "vi": "biến đổi",
+  "level": "B2"
+ },
+ {
+  "en": "vulnerable",
+  "vi": "dễ bị tổn thương",
+  "level": "B2"
+ },
+ {
+  "en": "abolish",
+  "vi": "bãi bỏ",
+  "level": "C1"
+ },
+ {
+  "en": "abundant",
+  "vi": "dồi dào",
+  "level": "C1",
+  "syn": "plentiful",
+  "ant": "scarce"
+ },
+ {
+  "en": "accountability",
+  "vi": "trách nhiệm giải trình",
+  "level": "C1"
+ },
+ {
+  "en": "adverse",
+  "vi": "bất lợi",
+  "level": "C1",
+  "syn": "unfavourable",
+  "ant": "favourable"
+ },
+ {
+  "en": "advocate",
+  "vi": "ủng hộ",
+  "level": "C1"
+ },
+ {
+  "en": "aesthetic",
+  "vi": "thẩm mỹ",
+  "level": "C1"
+ },
+ {
+  "en": "affluent",
+  "vi": "giàu có",
+  "level": "C1",
+  "syn": "wealthy",
+  "ant": "poor"
+ },
+ {
+  "en": "aggravate",
+  "vi": "làm trầm trọng thêm",
+  "level": "C1"
+ },
+ {
+  "en": "allocate",
+  "vi": "phân bổ",
+  "level": "C1"
+ },
+ {
+  "en": "ambiguous",
+  "vi": "mơ hồ",
+  "level": "C1",
+  "syn": "vague",
+  "ant": "explicit"
+ },
+ {
+  "en": "amend",
+  "vi": "sửa đổi",
+  "level": "C1"
+ },
+ {
+  "en": "analogy",
+  "vi": "phép loại suy",
+  "level": "C1"
+ },
+ {
+  "en": "arbitrary",
+  "vi": "tùy tiện",
+  "level": "C1"
+ },
+ {
+  "en": "articulate",
+  "vi": "diễn đạt rõ ràng",
+  "level": "C1"
+ },
+ {
+  "en": "aspiration",
+  "vi": "khát vọng",
+  "level": "C1"
+ },
+ {
+  "en": "attain",
+  "vi": "đạt tới",
+  "level": "C1"
+ },
+ {
+  "en": "autonomy",
+  "vi": "quyền tự chủ",
+  "level": "C1"
+ },
+ {
+  "en": "benevolent",
+  "vi": "nhân từ",
+  "level": "C1"
+ },
+ {
+  "en": "bolster",
+  "vi": "củng cố",
+  "level": "C1"
+ },
+ {
+  "en": "breakthrough",
+  "vi": "bước đột phá",
+  "level": "C1"
+ },
+ {
+  "en": "bureaucracy",
+  "vi": "bộ máy quan liêu",
+  "level": "C1"
+ },
+ {
+  "en": "coerce",
+  "vi": "ép buộc",
+  "level": "C1"
+ },
+ {
+  "en": "coherent",
+  "vi": "mạch lạc",
+  "level": "C1"
+ },
+ {
+  "en": "coincide",
+  "vi": "trùng hợp",
+  "level": "C1"
+ },
+ {
+  "en": "collaborate",
+  "vi": "hợp tác",
+  "level": "C1"
+ },
+ {
+  "en": "compel",
+  "vi": "buộc phải",
+  "level": "C1"
+ },
+ {
+  "en": "complacent",
+  "vi": "tự mãn",
+  "level": "C1"
+ },
+ {
+  "en": "comprehensive",
+  "vi": "toàn diện",
+  "level": "C1"
+ },
+ {
+  "en": "concede",
+  "vi": "nhượng bộ",
+  "level": "C1"
+ },
+ {
+  "en": "concise",
+  "vi": "ngắn gọn",
+  "level": "C1",
+  "syn": "brief",
+  "ant": "lengthy"
+ },
+ {
+  "en": "condemn",
+  "vi": "lên án",
+  "level": "C1"
+ },
+ {
+  "en": "consensus",
+  "vi": "sự đồng thuận",
+  "level": "C1"
+ },
+ {
+  "en": "conspicuous",
+  "vi": "dễ thấy",
+  "level": "C1"
+ },
+ {
+  "en": "contempt",
+  "vi": "sự khinh miệt",
+  "level": "C1"
+ },
+ {
+  "en": "contradict",
+  "vi": "mâu thuẫn",
+  "level": "C1"
+ },
+ {
+  "en": "conventional",
+  "vi": "theo lối thông thường",
+  "level": "C1"
+ },
+ {
+  "en": "credibility",
+  "vi": "uy tín",
+  "level": "C1"
+ },
+ {
+  "en": "curtail",
+  "vi": "cắt giảm",
+  "level": "C1"
+ },
+ {
+  "en": "daunting",
+  "vi": "gây nản lòng",
+  "level": "C1"
+ },
+ {
+  "en": "deficiency",
+  "vi": "sự thiếu hụt",
+  "level": "C1"
+ },
+ {
+  "en": "depict",
+  "vi": "miêu tả",
+  "level": "C1"
+ },
+ {
+  "en": "deprive",
+  "vi": "tước đoạt",
+  "level": "C1"
+ },
+ {
+  "en": "deteriorate",
+  "vi": "xấu đi",
+  "level": "C1"
+ },
+ {
+  "en": "deterrent",
+  "vi": "biện pháp răn đe",
+  "level": "C1"
+ },
+ {
+  "en": "detrimental",
+  "vi": "có hại",
+  "level": "C1",
+  "syn": "harmful",
+  "ant": "beneficial"
+ },
+ {
+  "en": "dilemma",
+  "vi": "tình thế khó xử",
+  "level": "C1"
+ },
+ {
+  "en": "diligent",
+  "vi": "siêng năng",
+  "level": "C1"
+ },
+ {
+  "en": "discrepancy",
+  "vi": "sự sai lệch",
+  "level": "C1"
+ },
+ {
+  "en": "disrupt",
+  "vi": "làm gián đoạn",
+  "level": "C1"
+ },
+ {
+  "en": "dwindle",
+  "vi": "teo dần",
+  "level": "C1"
+ },
+ {
+  "en": "elaborate",
+  "vi": "công phu",
+  "level": "C1"
+ },
+ {
+  "en": "elicit",
+  "vi": "khơi gợi",
+  "level": "C1"
+ },
+ {
+  "en": "eloquent",
+  "vi": "hùng hồn",
+  "level": "C1"
+ },
+ {
+  "en": "empirical",
+  "vi": "dựa trên thực nghiệm",
+  "level": "C1"
+ },
+ {
+  "en": "endorse",
+  "vi": "tán thành",
+  "level": "C1"
+ },
+ {
+  "en": "entail",
+  "vi": "kéo theo",
+  "level": "C1"
+ },
+ {
+  "en": "entrenched",
+  "vi": "ăn sâu",
+  "level": "C1"
+ },
+ {
+  "en": "exacerbate",
+  "vi": "làm tồi tệ hơn",
+  "level": "C1"
+ },
+ {
+  "en": "exempt",
+  "vi": "được miễn",
+  "level": "C1"
+ },
+ {
+  "en": "exploit",
+  "vi": "khai thác; lợi dụng",
+  "level": "C1"
+ },
+ {
+  "en": "feasible",
+  "vi": "khả thi",
+  "level": "C1",
+  "syn": "practicable",
+  "ant": "impossible"
+ },
+ {
+  "en": "fluctuate",
+  "vi": "dao động",
+  "level": "C1"
+ },
+ {
+  "en": "foster",
+  "vi": "nuôi dưỡng",
+  "level": "C1"
+ },
+ {
+  "en": "fragile",
+  "vi": "mỏng manh",
+  "level": "C1"
+ },
+ {
+  "en": "futile",
+  "vi": "vô ích",
+  "level": "C1",
+  "syn": "pointless",
+  "ant": "fruitful"
+ },
+ {
+  "en": "hamper",
+  "vi": "cản trở",
+  "level": "C1"
+ },
+ {
+  "en": "hierarchy",
+  "vi": "hệ thống cấp bậc",
+  "level": "C1"
+ },
+ {
+  "en": "hypothesis",
+  "vi": "giả thuyết",
+  "level": "C1"
+ },
+ {
+  "en": "imminent",
+  "vi": "sắp xảy ra",
+  "level": "C1"
+ },
+ {
+  "en": "impartial",
+  "vi": "vô tư, không thiên vị",
+  "level": "C1"
+ },
+ {
+  "en": "implicit",
+  "vi": "ngầm định",
+  "level": "C1"
+ },
+ {
+  "en": "incentive",
+  "vi": "động lực khuyến khích",
+  "level": "C1"
+ },
+ {
+  "en": "indigenous",
+  "vi": "bản địa",
+  "level": "C1"
+ },
+ {
+  "en": "inherent",
+  "vi": "vốn có",
+  "level": "C1"
+ },
+ {
+  "en": "inhibit",
+  "vi": "kìm hãm",
+  "level": "C1"
+ },
+ {
+  "en": "integrity",
+  "vi": "sự chính trực",
+  "level": "C1"
+ },
+ {
+  "en": "intricate",
+  "vi": "tinh vi",
+  "level": "C1"
+ },
+ {
+  "en": "intrinsic",
+  "vi": "nội tại",
+  "level": "C1"
+ },
+ {
+  "en": "jeopardise",
+  "vi": "gây nguy hại",
+  "level": "C1"
+ },
+ {
+  "en": "legitimate",
+  "vi": "hợp pháp",
+  "level": "C1"
+ },
+ {
+  "en": "lucrative",
+  "vi": "sinh lợi cao",
+  "level": "C1"
+ },
+ {
+  "en": "meticulous",
+  "vi": "tỉ mỉ",
+  "level": "C1"
+ },
+ {
+  "en": "mitigate",
+  "vi": "giảm nhẹ",
+  "level": "C1"
+ },
+ {
+  "en": "mundane",
+  "vi": "tẻ nhạt",
+  "level": "C1"
+ },
+ {
+  "en": "notorious",
+  "vi": "khét tiếng",
+  "level": "C1"
+ },
+ {
+  "en": "obsolete",
+  "vi": "lỗi thời",
+  "level": "C1",
+  "syn": "outdated",
+  "ant": "current"
+ },
+ {
+  "en": "ominous",
+  "vi": "đáng ngại",
+  "level": "C1"
+ },
+ {
+  "en": "paramount",
+  "vi": "tối quan trọng",
+  "level": "C1"
+ },
+ {
+  "en": "perpetuate",
+  "vi": "làm cho kéo dài mãi",
+  "level": "C1"
+ },
+ {
+  "en": "plausible",
+  "vi": "có vẻ hợp lý",
+  "level": "C1"
+ },
+ {
+  "en": "pragmatic",
+  "vi": "thực dụng",
+  "level": "C1"
+ },
+ {
+  "en": "precarious",
+  "vi": "bấp bênh",
+  "level": "C1"
+ },
+ {
+  "en": "predecessor",
+  "vi": "người tiền nhiệm",
+  "level": "C1"
+ },
+ {
+  "en": "prevalent",
+  "vi": "phổ biến",
+  "level": "C1",
+  "syn": "widespread",
+  "ant": "rare"
+ },
+ {
+  "en": "profound",
+  "vi": "sâu sắc",
+  "level": "C1"
+ },
+ {
+  "en": "proliferation",
+  "vi": "sự gia tăng nhanh",
+  "level": "C1"
+ },
+ {
+  "en": "prudent",
+  "vi": "thận trọng",
+  "level": "C1",
+  "syn": "cautious",
+  "ant": "reckless"
+ },
+ {
+  "en": "rebuke",
+  "vi": "khiển trách",
+  "level": "C1"
+ },
+ {
+  "en": "redundant",
+  "vi": "dư thừa",
+  "level": "C1"
+ },
+ {
+  "en": "resilient",
+  "vi": "kiên cường",
+  "level": "C1"
+ },
+ {
+  "en": "scrutiny",
+  "vi": "sự xem xét kỹ lưỡng",
+  "level": "C1"
+ },
+ {
+  "en": "stringent",
+  "vi": "nghiêm ngặt",
+  "level": "C1",
+  "syn": "strict",
+  "ant": "lenient"
+ },
+ {
+  "en": "subsidy",
+  "vi": "tiền trợ cấp",
+  "level": "C1"
+ },
+ {
+  "en": "subtle",
+  "vi": "tế nhị",
+  "level": "C1"
+ },
+ {
+  "en": "undermine",
+  "vi": "làm suy yếu",
+  "level": "C1"
+ },
+ {
+  "en": "unprecedented",
+  "vi": "chưa từng có",
+  "level": "C1"
+ },
+ {
+  "en": "viable",
+  "vi": "có thể tồn tại được",
+  "level": "C1"
+ },
+ {
+  "en": "volatile",
+  "vi": "dễ biến động",
+  "level": "C1",
+  "syn": "unstable",
+  "ant": "stable"
+ },
+ {
+  "en": "abate",
+  "vi": "dịu đi",
+  "level": "C2"
+ },
+ {
+  "en": "aberration",
+  "vi": "sự lệch lạc",
+  "level": "C2"
+ },
+ {
+  "en": "abstruse",
+  "vi": "khó hiểu",
+  "level": "C2"
+ },
+ {
+  "en": "acrimonious",
+  "vi": "gay gắt",
+  "level": "C2"
+ },
+ {
+  "en": "admonish",
+  "vi": "răn bảo",
+  "level": "C2"
+ },
+ {
+  "en": "alacrity",
+  "vi": "sự sốt sắng",
+  "level": "C2"
+ },
+ {
+  "en": "amalgamate",
+  "vi": "hợp nhất",
+  "level": "C2"
+ },
+ {
+  "en": "ameliorate",
+  "vi": "cải thiện tình trạng",
+  "level": "C2"
+ },
+ {
+  "en": "anachronism",
+  "vi": "sự lỗi thời về niên đại",
+  "level": "C2"
+ },
+ {
+  "en": "antipathy",
+  "vi": "ác cảm",
+  "level": "C2"
+ },
+ {
+  "en": "apathy",
+  "vi": "sự thờ ơ",
+  "level": "C2"
+ },
+ {
+  "en": "ardent",
+  "vi": "nhiệt thành",
+  "level": "C2",
+  "syn": "passionate",
+  "ant": "indifferent"
+ },
+ {
+  "en": "arduous",
+  "vi": "gian nan",
+  "level": "C2",
+  "syn": "strenuous",
+  "ant": "effortless"
+ },
+ {
+  "en": "ascetic",
+  "vi": "khổ hạnh",
+  "level": "C2"
+ },
+ {
+  "en": "astute",
+  "vi": "sắc sảo",
+  "level": "C2"
+ },
+ {
+  "en": "audacious",
+  "vi": "táo bạo",
+  "level": "C2",
+  "syn": "bold",
+  "ant": "timid"
+ },
+ {
+  "en": "austere",
+  "vi": "khắc khổ",
+  "level": "C2"
+ },
+ {
+  "en": "banal",
+  "vi": "sáo rỗng",
+  "level": "C2",
+  "syn": "trite",
+  "ant": "original"
+ },
+ {
+  "en": "belligerent",
+  "vi": "hiếu chiến",
+  "level": "C2",
+  "syn": "aggressive",
+  "ant": "peaceful"
+ },
+ {
+  "en": "bellwether",
+  "vi": "chỉ báo xu hướng",
+  "level": "C2"
+ },
+ {
+  "en": "cacophony",
+  "vi": "âm thanh chói tai",
+  "level": "C2"
+ },
+ {
+  "en": "cajole",
+  "vi": "dỗ ngọt",
+  "level": "C2"
+ },
+ {
+  "en": "candour",
+  "vi": "sự thẳng thắn",
+  "level": "C2"
+ },
+ {
+  "en": "capricious",
+  "vi": "thất thường",
+  "level": "C2"
+ },
+ {
+  "en": "castigate",
+  "vi": "trừng phạt nặng lời",
+  "level": "C2"
+ },
+ {
+  "en": "circumspect",
+  "vi": "dè dặt",
+  "level": "C2"
+ },
+ {
+  "en": "clandestine",
+  "vi": "bí mật, lén lút",
+  "level": "C2"
+ },
+ {
+  "en": "cogent",
+  "vi": "đanh thép",
+  "level": "C2"
+ },
+ {
+  "en": "conflate",
+  "vi": "đánh đồng",
+  "level": "C2"
+ },
+ {
+  "en": "conundrum",
+  "vi": "câu hỏi hóc búa",
+  "level": "C2"
+ },
+ {
+  "en": "copious",
+  "vi": "phong phú, nhiều",
+  "level": "C2",
+  "syn": "ample",
+  "ant": "meagre"
+ },
+ {
+  "en": "deference",
+  "vi": "sự cung kính",
+  "level": "C2"
+ },
+ {
+  "en": "deleterious",
+  "vi": "độc hại",
+  "level": "C2"
+ },
+ {
+  "en": "demure",
+  "vi": "e lệ",
+  "level": "C2"
+ },
+ {
+  "en": "denigrate",
+  "vi": "gièm pha",
+  "level": "C2"
+ },
+ {
+  "en": "desultory",
+  "vi": "rời rạc",
+  "level": "C2"
+ },
+ {
+  "en": "didactic",
+  "vi": "mang tính giáo huấn",
+  "level": "C2"
+ },
+ {
+  "en": "diffident",
+  "vi": "rụt rè",
+  "level": "C2"
+ },
+ {
+  "en": "disparate",
+  "vi": "khác biệt hẳn",
+  "level": "C2"
+ },
+ {
+  "en": "ebullient",
+  "vi": "sôi nổi",
+  "level": "C2"
+ },
+ {
+  "en": "efficacy",
+  "vi": "hiệu lực",
+  "level": "C2"
+ },
+ {
+  "en": "egregious",
+  "vi": "quá quắt",
+  "level": "C2"
+ },
+ {
+  "en": "enervate",
+  "vi": "làm kiệt sức",
+  "level": "C2"
+ },
+ {
+  "en": "ephemeral",
+  "vi": "phù du",
+  "level": "C2",
+  "syn": "fleeting",
+  "ant": "permanent"
+ },
+ {
+  "en": "equanimity",
+  "vi": "sự bình thản",
+  "level": "C2"
+ },
+ {
+  "en": "equivocate",
+  "vi": "nói nước đôi",
+  "level": "C2"
+ },
+ {
+  "en": "erudite",
+  "vi": "uyên bác",
+  "level": "C2",
+  "syn": "learned",
+  "ant": "ignorant"
+ },
+ {
+  "en": "esoteric",
+  "vi": "chỉ người trong giới mới hiểu",
+  "level": "C2"
+ },
+ {
+  "en": "exonerate",
+  "vi": "giải oan",
+  "level": "C2"
+ },
+ {
+  "en": "expedient",
+  "vi": "biện pháp tạm thời có lợi",
+  "level": "C2"
+ },
+ {
+  "en": "fastidious",
+  "vi": "kỹ tính",
+  "level": "C2"
+ },
+ {
+  "en": "fecund",
+  "vi": "màu mỡ",
+  "level": "C2"
+ },
+ {
+  "en": "garrulous",
+  "vi": "lắm lời",
+  "level": "C2",
+  "syn": "talkative",
+  "ant": "reticent"
+ },
+ {
+  "en": "gregarious",
+  "vi": "thích giao du",
+  "level": "C2"
+ },
+ {
+  "en": "hackneyed",
+  "vi": "nhàm, cũ rích",
+  "level": "C2"
+ },
+ {
+  "en": "iconoclast",
+  "vi": "người đả phá tín ngưỡng cũ",
+  "level": "C2"
+ },
+ {
+  "en": "idiosyncrasy",
+  "vi": "nét lập dị riêng",
+  "level": "C2"
+ },
+ {
+  "en": "impecunious",
+  "vi": "túng thiếu",
+  "level": "C2"
+ },
+ {
+  "en": "inchoate",
+  "vi": "mới manh nha",
+  "level": "C2"
+ },
+ {
+  "en": "incongruous",
+  "vi": "lạc lõng",
+  "level": "C2"
+ },
+ {
+  "en": "indolent",
+  "vi": "lười biếng",
+  "level": "C2",
+  "syn": "idle",
+  "ant": "industrious"
+ },
+ {
+  "en": "ineffable",
+  "vi": "khó tả thành lời",
+  "level": "C2"
+ },
+ {
+  "en": "inimical",
+  "vi": "thù địch",
+  "level": "C2"
+ },
+ {
+  "en": "insidious",
+  "vi": "âm ỉ, nguy hại ngầm",
+  "level": "C2"
+ },
+ {
+  "en": "intransigent",
+  "vi": "không khoan nhượng",
+  "level": "C2"
+ },
+ {
+  "en": "inveterate",
+  "vi": "thâm căn cố đế",
+  "level": "C2"
+ },
+ {
+  "en": "laconic",
+  "vi": "kiệm lời",
+  "level": "C2",
+  "syn": "terse",
+  "ant": "wordy"
+ },
+ {
+  "en": "loquacious",
+  "vi": "ba hoa",
+  "level": "C2"
+ },
+ {
+  "en": "magnanimous",
+  "vi": "cao thượng",
+  "level": "C2"
+ },
+ {
+  "en": "mendacious",
+  "vi": "dối trá",
+  "level": "C2",
+  "syn": "deceitful",
+  "ant": "truthful"
+ },
+ {
+  "en": "mercurial",
+  "vi": "sớm nắng chiều mưa",
+  "level": "C2"
+ },
+ {
+  "en": "munificent",
+  "vi": "hào phóng tột bậc",
+  "level": "C2"
+ },
+ {
+  "en": "nefarious",
+  "vi": "bất chính",
+  "level": "C2"
+ },
+ {
+  "en": "obdurate",
+  "vi": "ngoan cố",
+  "level": "C2",
+  "syn": "stubborn",
+  "ant": "amenable"
+ },
+ {
+  "en": "obfuscate",
+  "vi": "làm rối nghĩa",
+  "level": "C2"
+ },
+ {
+  "en": "obsequious",
+  "vi": "xu nịnh",
+  "level": "C2"
+ },
+ {
+  "en": "ostentatious",
+  "vi": "phô trương",
+  "level": "C2"
+ },
+ {
+  "en": "panacea",
+  "vi": "thuốc trị bách bệnh",
+  "level": "C2"
+ },
+ {
+  "en": "paucity",
+  "vi": "sự khan hiếm",
+  "level": "C2",
+  "syn": "dearth",
+  "ant": "abundance"
+ },
+ {
+  "en": "perfunctory",
+  "vi": "qua loa",
+  "level": "C2"
+ },
+ {
+  "en": "pernicious",
+  "vi": "nguy hại",
+  "level": "C2"
+ },
+ {
+  "en": "perspicacious",
+  "vi": "sáng suốt",
+  "level": "C2"
+ },
+ {
+  "en": "petulant",
+  "vi": "hờn dỗi",
+  "level": "C2"
+ },
+ {
+  "en": "pithy",
+  "vi": "súc tích",
+  "level": "C2"
+ },
+ {
+  "en": "platitude",
+  "vi": "lời nói sáo mòn",
+  "level": "C2"
+ },
+ {
+  "en": "propitious",
+  "vi": "thuận lợi",
+  "level": "C2"
+ },
+ {
+  "en": "pugnacious",
+  "vi": "hay gây gổ",
+  "level": "C2"
+ },
+ {
+  "en": "quixotic",
+  "vi": "viển vông",
+  "level": "C2"
+ },
+ {
+  "en": "recalcitrant",
+  "vi": "bướng bỉnh",
+  "level": "C2"
+ },
+ {
+  "en": "recondite",
+  "vi": "thâm thúy khó hiểu",
+  "level": "C2"
+ },
+ {
+  "en": "sagacious",
+  "vi": "khôn ngoan",
+  "level": "C2"
+ },
+ {
+  "en": "sanguine",
+  "vi": "lạc quan",
+  "level": "C2",
+  "syn": "optimistic",
+  "ant": "pessimistic"
+ },
+ {
+  "en": "solicitous",
+  "vi": "ân cần",
+  "level": "C2"
+ },
+ {
+  "en": "spurious",
+  "vi": "giả mạo",
+  "level": "C2"
+ },
+ {
+  "en": "taciturn",
+  "vi": "lầm lì",
+  "level": "C2",
+  "syn": "reserved",
+  "ant": "chatty"
+ },
+ {
+  "en": "ubiquitous",
+  "vi": "có mặt khắp nơi",
+  "level": "C2",
+  "syn": "omnipresent",
+  "ant": "scarce"
+ },
+ {
+  "en": "vacillate",
+  "vi": "lưỡng lự",
+  "level": "C2"
+ },
+ {
+  "en": "venerate",
+  "vi": "tôn kính",
+  "level": "C2"
+ },
+ {
+  "en": "verbose",
+  "vi": "dài dòng",
+  "level": "C2"
+ },
+ {
+  "en": "vociferous",
+  "vi": "la lối ầm ĩ",
+  "level": "C2"
+ },
+ {
+  "en": "zealous",
+  "vi": "hăng hái",
+  "level": "C2"
+ },
+ {
+  "en": "ability",
+  "vi": "khả năng",
+  "level": "B1",
+  "syn": "capability"
+ },
+ {
+  "en": "absent",
+  "vi": "vắng mặt",
+  "level": "B1",
+  "ant": "present"
+ },
+ {
+  "en": "accept",
+  "vi": "chấp nhận",
+  "level": "B1",
+  "ant": "refuse"
+ },
+ {
+  "en": "access",
+  "vi": "quyền truy cập; tiếp cận",
+  "level": "B1"
+ },
+ {
+  "en": "accident",
+  "vi": "tai nạn",
+  "level": "B1"
+ },
+ {
+  "en": "account",
+  "vi": "tài khoản",
+  "level": "B1"
+ },
+ {
+  "en": "active",
+  "vi": "năng động; chủ động",
+  "level": "B1",
+  "ant": "passive"
+ },
+ {
+  "en": "activity",
+  "vi": "hoạt động",
+  "level": "B1"
+ },
+ {
+  "en": "add",
+  "vi": "thêm vào",
+  "level": "B1",
+  "ant": "remove"
+ },
+ {
+  "en": "address",
+  "vi": "địa chỉ; giải quyết",
+  "level": "B1"
+ },
+ {
+  "en": "adult",
+  "vi": "người lớn",
+  "level": "B1"
+ },
+ {
+  "en": "adventure",
+  "vi": "cuộc phiêu lưu",
+  "level": "B1"
+ },
+ {
+  "en": "advice",
+  "vi": "lời khuyên",
+  "level": "B1"
+ },
+ {
+  "en": "agree",
+  "vi": "đồng ý",
+  "level": "B1",
+  "ant": "disagree"
+ },
+ {
+  "en": "allow",
+  "vi": "cho phép",
+  "level": "B1",
+  "syn": "permit",
+  "ant": "forbid"
+ },
+ {
+  "en": "almost",
+  "vi": "hầu như",
+  "level": "B1"
+ },
+ {
+  "en": "alone",
+  "vi": "một mình",
+  "level": "B1"
+ },
+ {
+  "en": "already",
+  "vi": "đã rồi",
+  "level": "B1"
+ },
+ {
+  "en": "amazing",
+  "vi": "tuyệt vời; kinh ngạc",
+  "level": "B1"
+ },
+ {
+  "en": "amount",
+  "vi": "số lượng",
+  "level": "B1"
+ },
+ {
+  "en": "announce",
+  "vi": "thông báo",
+  "level": "B1"
+ },
+ {
+  "en": "appear",
+  "vi": "xuất hiện",
+  "level": "B1",
+  "ant": "disappear"
+ },
+ {
+  "en": "apply",
+  "vi": "ứng tuyển; áp dụng",
+  "level": "B1"
+ },
+ {
+  "en": "appointment",
+  "vi": "cuộc hẹn",
+  "level": "B1"
+ },
+ {
+  "en": "argue",
+  "vi": "tranh cãi",
+  "level": "B1"
+ },
+ {
+  "en": "arrange",
+  "vi": "sắp xếp",
+  "level": "B1"
+ },
+ {
+  "en": "article",
+  "vi": "bài báo",
+  "level": "B1"
+ },
+ {
+  "en": "asleep",
+  "vi": "đang ngủ",
+  "level": "B1",
+  "ant": "awake"
+ },
+ {
+  "en": "attend",
+  "vi": "tham dự",
+  "level": "B1"
+ },
+ {
+  "en": "attract",
+  "vi": "thu hút",
+  "level": "B1"
+ },
+ {
+  "en": "audience",
+  "vi": "khán giả",
+  "level": "B1"
+ },
+ {
+  "en": "average",
+  "vi": "trung bình",
+  "level": "B1"
+ },
+ {
+  "en": "awake",
+  "vi": "tỉnh táo; đang thức",
+  "level": "B1",
+  "ant": "asleep"
+ },
+ {
+  "en": "background",
+  "vi": "nền tảng; bối cảnh",
+  "level": "B1"
+ },
+ {
+  "en": "balance",
+  "vi": "sự cân bằng",
+  "level": "B1"
+ },
+ {
+  "en": "beauty",
+  "vi": "vẻ đẹp",
+  "level": "B1"
+ },
+ {
+  "en": "become",
+  "vi": "trở thành",
+  "level": "B1"
+ },
+ {
+  "en": "believe",
+  "vi": "tin tưởng",
+  "level": "B1"
+ },
+ {
+  "en": "belong",
+  "vi": "thuộc về",
+  "level": "B1"
+ },
+ {
+  "en": "beyond",
+  "vi": "vượt ra ngoài",
+  "level": "B1"
+ },
+ {
+  "en": "bill",
+  "vi": "hóa đơn",
+  "level": "B1"
+ },
+ {
+  "en": "blame",
+  "vi": "đổ lỗi",
+  "level": "B1"
+ },
+ {
+  "en": "blank",
+  "vi": "trống rỗng",
+  "level": "B1"
+ },
+ {
+  "en": "block",
+  "vi": "chặn; khối",
+  "level": "B1"
+ },
+ {
+  "en": "board",
+  "vi": "bảng; hội đồng",
+  "level": "B1"
+ },
+ {
+  "en": "border",
+  "vi": "biên giới",
+  "level": "B1"
+ },
+ {
+  "en": "bother",
+  "vi": "làm phiền",
+  "level": "B1"
+ },
+ {
+  "en": "brain",
+  "vi": "não bộ",
+  "level": "B1"
+ },
+ {
+  "en": "branch",
+  "vi": "chi nhánh; cành cây",
+  "level": "B1"
+ },
+ {
+  "en": "brave",
+  "vi": "dũng cảm",
+  "level": "B1",
+  "ant": "cowardly"
+ },
+ {
+  "en": "breathe",
+  "vi": "hít thở",
+  "level": "B1"
+ },
+ {
+  "en": "bridge",
+  "vi": "cây cầu",
+  "level": "B1"
+ },
+ {
+  "en": "bright",
+  "vi": "tươi sáng; thông minh",
+  "level": "B1",
+  "ant": "dark"
+ },
+ {
+  "en": "brilliant",
+  "vi": "xuất sắc; rực rỡ",
+  "level": "B1"
+ },
+ {
+  "en": "budget",
+  "vi": "ngân sách",
+  "level": "B1"
+ },
+ {
+  "en": "business",
+  "vi": "kinh doanh; doanh nghiệp",
+  "level": "B1"
+ },
+ {
+  "en": "calm",
+  "vi": "bình tĩnh",
+  "level": "B1",
+  "ant": "nervous"
+ },
+ {
+  "en": "cancel",
+  "vi": "hủy bỏ",
+  "level": "B1"
+ },
+ {
+  "en": "capital",
+  "vi": "thủ đô; vốn",
+  "level": "B1"
+ },
+ {
+  "en": "careful",
+  "vi": "cẩn thận",
+  "level": "B1",
+  "ant": "careless"
+ },
+ {
+  "en": "cause",
+  "vi": "nguyên nhân; gây ra",
+  "level": "B1"
+ },
+ {
+  "en": "celebrate",
+  "vi": "ăn mừng; kỷ niệm",
+  "level": "B1"
+ },
+ {
+  "en": "century",
+  "vi": "thế kỷ",
+  "level": "B1"
+ },
+ {
+  "en": "certain",
+  "vi": "chắc chắn",
+  "level": "B1",
+  "ant": "uncertain"
+ },
+ {
+  "en": "chance",
+  "vi": "cơ hội; sự tình cờ",
+  "level": "B1"
+ },
+ {
+  "en": "channel",
+  "vi": "kênh",
+  "level": "B1"
+ },
+ {
+  "en": "character",
+  "vi": "nhân vật; tính cách",
+  "level": "B1"
+ },
+ {
+  "en": "charge",
+  "vi": "tính phí; sạc pin",
+  "level": "B1"
+ },
+ {
+  "en": "chat",
+  "vi": "trò chuyện",
+  "level": "B1"
+ },
+ {
+  "en": "check",
+  "vi": "kiểm tra",
+  "level": "B1"
+ },
+ {
+  "en": "choice",
+  "vi": "sự lựa chọn",
+  "level": "B1"
+ },
+ {
+  "en": "circle",
+  "vi": "hình tròn",
+  "level": "B1"
+ },
+ {
+  "en": "clear",
+  "vi": "rõ ràng",
+  "level": "B1",
+  "ant": "unclear"
+ },
+ {
+  "en": "clever",
+  "vi": "thông minh; khéo léo",
+  "level": "B1"
+ },
+ {
+  "en": "climate",
+  "vi": "khí hậu",
+  "level": "B1"
+ },
+ {
+  "en": "climb",
+  "vi": "leo trèo",
+  "level": "B1"
+ },
+ {
+  "en": "coach",
+  "vi": "huấn luyện viên",
+  "level": "B1"
+ },
+ {
+  "en": "coast",
+  "vi": "bờ biển",
+  "level": "B1"
+ },
+ {
+  "en": "collect",
+  "vi": "thu thập; sưu tầm",
+  "level": "B1"
+ },
+ {
+  "en": "college",
+  "vi": "trường cao đẳng",
+  "level": "B1"
+ },
+ {
+  "en": "comment",
+  "vi": "bình luận",
+  "level": "B1"
+ },
+ {
+  "en": "common",
+  "vi": "phổ biến; chung",
+  "level": "B1",
+  "ant": "rare"
+ },
+ {
+  "en": "communicate",
+  "vi": "giao tiếp",
+  "level": "B1"
+ },
+ {
+  "en": "company",
+  "vi": "công ty",
+  "level": "B1"
+ },
+ {
+  "en": "complete",
+  "vi": "hoàn thành; đầy đủ",
+  "level": "B1",
+  "ant": "incomplete"
+ },
+ {
+  "en": "condition",
+  "vi": "điều kiện; tình trạng",
+  "level": "B1"
+ },
+ {
+  "en": "confirm",
+  "vi": "xác nhận",
+  "level": "B1"
+ },
+ {
+  "en": "connect",
+  "vi": "kết nối",
+  "level": "B1",
+  "ant": "disconnect"
+ },
+ {
+  "en": "contact",
+  "vi": "liên hệ",
+  "level": "B1"
+ },
+ {
+  "en": "contain",
+  "vi": "chứa đựng",
+  "level": "B1"
+ },
+ {
+  "en": "continue",
+  "vi": "tiếp tục",
+  "level": "B1",
+  "ant": "stop"
+ },
+ {
+  "en": "control",
+  "vi": "kiểm soát",
+  "level": "B1"
+ },
+ {
+  "en": "conversation",
+  "vi": "cuộc trò chuyện",
+  "level": "B1"
+ },
+ {
+  "en": "convince",
+  "vi": "thuyết phục",
+  "level": "B1"
+ },
+ {
+  "en": "correct",
+  "vi": "chính xác; sửa đúng",
+  "level": "B1",
+  "ant": "incorrect"
+ },
+ {
+  "en": "cost",
+  "vi": "chi phí; có giá",
+  "level": "B1"
+ },
+ {
+  "en": "cough",
+  "vi": "ho",
+  "level": "B1"
+ },
+ {
+  "en": "count",
+  "vi": "đếm",
+  "level": "B1"
+ },
+ {
+  "en": "courage",
+  "vi": "lòng dũng cảm",
+  "level": "B1"
+ },
+ {
+  "en": "course",
+  "vi": "khóa học",
+  "level": "B1"
+ },
+ {
+  "en": "cover",
+  "vi": "che phủ; bao gồm",
+  "level": "B1"
+ },
+ {
+  "en": "create",
+  "vi": "tạo ra",
+  "level": "B1"
+ },
+ {
+  "en": "credit",
+  "vi": "tín dụng; công lao",
+  "level": "B1"
+ },
+ {
+  "en": "crime",
+  "vi": "tội phạm",
+  "level": "B1"
+ },
+ {
+  "en": "crowd",
+  "vi": "đám đông",
+  "level": "B1"
+ },
+ {
+  "en": "cruel",
+  "vi": "tàn nhẫn",
+  "level": "B1",
+  "ant": "kind"
+ },
+ {
+  "en": "daily",
+  "vi": "hằng ngày",
+  "level": "B1"
+ },
+ {
+  "en": "deal",
+  "vi": "thỏa thuận; giải quyết",
+  "level": "B1"
+ },
+ {
+  "en": "deep",
+  "vi": "sâu",
+  "level": "B1",
+  "ant": "shallow"
+ },
+ {
+  "en": "degree",
+  "vi": "bằng cấp; độ",
+  "level": "B1"
+ },
+ {
+  "en": "delay",
+  "vi": "trì hoãn",
+  "level": "B1"
+ },
+ {
+  "en": "demand",
+  "vi": "yêu cầu; nhu cầu",
+  "level": "B1"
+ },
+ {
+  "en": "depend",
+  "vi": "phụ thuộc",
+  "level": "B1"
+ },
+ {
+  "en": "describe",
+  "vi": "miêu tả",
+  "level": "B1"
+ },
+ {
+  "en": "deserve",
+  "vi": "xứng đáng",
+  "level": "B1"
+ },
+ {
+  "en": "absolute",
+  "vi": "tuyệt đối",
+  "level": "B2",
+  "syn": "total",
+  "ant": "partial"
+ },
+ {
+  "en": "abstract",
+  "vi": "trừu tượng",
+  "level": "B2",
+  "ant": "concrete"
+ },
+ {
+  "en": "academic",
+  "vi": "thuộc học thuật",
+  "level": "B2"
+ },
+ {
+  "en": "adapt",
+  "vi": "thích nghi",
+  "level": "B2",
+  "syn": "adjust"
+ },
+ {
+  "en": "addition",
+  "vi": "sự thêm vào",
+  "level": "B2"
+ },
+ {
+  "en": "administration",
+  "vi": "sự quản trị; chính quyền",
+  "level": "B2"
+ },
+ {
+  "en": "adopt",
+  "vi": "nhận nuôi; áp dụng",
+  "level": "B2"
+ },
+ {
+  "en": "advance",
+  "vi": "tiến bộ; ứng trước",
+  "level": "B2"
+ },
+ {
+  "en": "affair",
+  "vi": "vấn đề; công việc",
+  "level": "B2"
+ },
+ {
+  "en": "agency",
+  "vi": "cơ quan; đại lý",
+  "level": "B2"
+ },
+ {
+  "en": "agenda",
+  "vi": "chương trình nghị sự",
+  "level": "B2"
+ },
+ {
+  "en": "aggressive",
+  "vi": "hung hăng; quyết liệt",
+  "level": "B2"
+ },
+ {
+  "en": "agriculture",
+  "vi": "nông nghiệp",
+  "level": "B2"
+ },
+ {
+  "en": "alter",
+  "vi": "thay đổi",
+  "level": "B2",
+  "syn": "modify"
+ },
+ {
+  "en": "annual",
+  "vi": "hằng năm",
+  "level": "B2",
+  "syn": "yearly"
+ },
+ {
+  "en": "anxiety",
+  "vi": "sự lo âu",
+  "level": "B2"
+ },
+ {
+  "en": "apparent",
+  "vi": "rõ ràng; hiển nhiên",
+  "level": "B2",
+  "syn": "obvious"
+ },
+ {
+  "en": "appeal",
+  "vi": "kêu gọi; sức hấp dẫn",
+  "level": "B2"
+ },
+ {
+  "en": "approach",
+  "vi": "tiếp cận; phương pháp",
+  "level": "B2"
+ },
+ {
+  "en": "approve",
+  "vi": "phê duyệt; tán thành",
+  "level": "B2",
+  "ant": "disapprove"
+ },
+ {
+  "en": "arise",
+  "vi": "nảy sinh",
+  "level": "B2"
+ },
+ {
+  "en": "artificial",
+  "vi": "nhân tạo",
+  "level": "B2",
+  "ant": "natural"
+ },
+ {
+  "en": "aspect",
+  "vi": "khía cạnh",
+  "level": "B2"
+ },
+ {
+  "en": "assist",
+  "vi": "hỗ trợ",
+  "level": "B2",
+  "syn": "help"
+ },
+ {
+  "en": "associate",
+  "vi": "liên kết; cộng sự",
+  "level": "B2"
+ },
+ {
+  "en": "assume",
+  "vi": "cho rằng; giả định",
+  "level": "B2"
+ },
+ {
+  "en": "assure",
+  "vi": "đảm bảo; trấn an",
+  "level": "B2"
+ },
+ {
+  "en": "attach",
+  "vi": "đính kèm; gắn vào",
+  "level": "B2",
+  "ant": "detach"
+ },
+ {
+  "en": "attempt",
+  "vi": "nỗ lực; thử",
+  "level": "B2",
+  "syn": "try"
+ },
+ {
+  "en": "authorities",
+  "vi": "chính quyền; nhà chức trách",
+  "level": "B2"
+ },
+ {
+  "en": "automatic",
+  "vi": "tự động",
+  "level": "B2",
+  "ant": "manual"
+ },
+ {
+  "en": "aware",
+  "vi": "nhận thức được",
+  "level": "B2",
+  "ant": "unaware"
+ },
+ {
+  "en": "barely",
+  "vi": "hầu như không",
+  "level": "B2",
+  "syn": "hardly"
+ },
+ {
+  "en": "behalf",
+  "vi": "thay mặt",
+  "level": "B2"
+ },
+ {
+  "en": "boost",
+  "vi": "thúc đẩy; tăng cường",
+  "level": "B2"
+ },
+ {
+  "en": "bound",
+  "vi": "chắc chắn; giới hạn",
+  "level": "B2"
+ },
+ {
+  "en": "broadcast",
+  "vi": "phát sóng",
+  "level": "B2"
+ },
+ {
+  "en": "burden",
+  "vi": "gánh nặng",
+  "level": "B2"
+ },
+ {
+  "en": "campaign",
+  "vi": "chiến dịch",
+  "level": "B2"
+ },
+ {
+  "en": "candidate",
+  "vi": "ứng viên",
+  "level": "B2"
+ },
+ {
+  "en": "capable",
+  "vi": "có năng lực",
+  "level": "B2",
+  "ant": "incapable"
+ },
+ {
+  "en": "capture",
+  "vi": "bắt giữ; nắm bắt",
+  "level": "B2"
+ },
+ {
+  "en": "category",
+  "vi": "hạng mục; thể loại",
+  "level": "B2"
+ },
+ {
+  "en": "cautious",
+  "vi": "thận trọng",
+  "level": "B2",
+  "ant": "reckless"
+ },
+ {
+  "en": "cease",
+  "vi": "ngừng; chấm dứt",
+  "level": "B2",
+  "syn": "stop"
+ },
+ {
+  "en": "characteristic",
+  "vi": "đặc điểm; đặc trưng",
+  "level": "B2"
+ },
+ {
+  "en": "charity",
+  "vi": "từ thiện",
+  "level": "B2"
+ },
+ {
+  "en": "cite",
+  "vi": "trích dẫn",
+  "level": "B2"
+ },
+ {
+  "en": "claim",
+  "vi": "tuyên bố; đòi hỏi",
+  "level": "B2"
+ },
+ {
+  "en": "clarify",
+  "vi": "làm rõ",
+  "level": "B2"
+ },
+ {
+  "en": "collapse",
+  "vi": "sụp đổ",
+  "level": "B2"
+ },
+ {
+  "en": "combine",
+  "vi": "kết hợp",
+  "level": "B2",
+  "ant": "separate"
+ },
+ {
+  "en": "command",
+  "vi": "ra lệnh; chỉ huy",
+  "level": "B2"
+ },
+ {
+  "en": "commercial",
+  "vi": "thuộc thương mại",
+  "level": "B2"
+ },
+ {
+  "en": "commit",
+  "vi": "cam kết; phạm (tội)",
+  "level": "B2"
+ },
+ {
+  "en": "competitive",
+  "vi": "có tính cạnh tranh",
+  "level": "B2"
+ },
+ {
+  "en": "complaint",
+  "vi": "lời phàn nàn; khiếu nại",
+  "level": "B2"
+ },
+ {
+  "en": "complicated",
+  "vi": "phức tạp",
+  "level": "B2",
+  "ant": "simple"
+ },
+ {
+  "en": "component",
+  "vi": "thành phần; linh kiện",
+  "level": "B2"
+ },
+ {
+  "en": "compose",
+  "vi": "sáng tác; tạo nên",
+  "level": "B2"
+ },
+ {
+  "en": "concept",
+  "vi": "khái niệm",
+  "level": "B2"
+ },
+ {
+  "en": "concern",
+  "vi": "mối quan tâm; lo ngại",
+  "level": "B2"
+ },
+ {
+  "en": "conclude",
+  "vi": "kết luận",
+  "level": "B2"
+ },
+ {
+  "en": "concrete",
+  "vi": "cụ thể; bê tông",
+  "level": "B2",
+  "ant": "abstract"
+ },
+ {
+  "en": "conduct",
+  "vi": "tiến hành; hạnh kiểm",
+  "level": "B2"
+ },
+ {
+  "en": "conflict",
+  "vi": "xung đột",
+  "level": "B2"
+ },
+ {
+  "en": "confront",
+  "vi": "đối mặt",
+  "level": "B2"
+ },
+ {
+  "en": "confusion",
+  "vi": "sự bối rối; nhầm lẫn",
+  "level": "B2"
+ },
+ {
+  "en": "conscious",
+  "vi": "có ý thức; tỉnh táo",
+  "level": "B2",
+  "ant": "unconscious"
+ },
+ {
+  "en": "conservative",
+  "vi": "bảo thủ",
+  "level": "B2"
+ },
+ {
+  "en": "consist",
+  "vi": "bao gồm",
+  "level": "B2"
+ },
+ {
+  "en": "constant",
+  "vi": "liên tục; không đổi",
+  "level": "B2"
+ },
+ {
+  "en": "construct",
+  "vi": "xây dựng",
+  "level": "B2"
+ },
+ {
+  "en": "consume",
+  "vi": "tiêu thụ",
+  "level": "B2"
+ },
+ {
+  "en": "context",
+  "vi": "ngữ cảnh; bối cảnh",
+  "level": "B2"
+ },
+ {
+  "en": "contract",
+  "vi": "hợp đồng",
+  "level": "B2"
+ },
+ {
+  "en": "contrast",
+  "vi": "sự tương phản",
+  "level": "B2"
+ },
+ {
+  "en": "convenient",
+  "vi": "thuận tiện",
+  "level": "B2",
+  "ant": "inconvenient"
+ },
+ {
+  "en": "convention",
+  "vi": "hội nghị; quy ước",
+  "level": "B2"
+ },
+ {
+  "en": "convincing",
+  "vi": "có sức thuyết phục",
+  "level": "B2"
+ },
+ {
+  "en": "core",
+  "vi": "cốt lõi",
+  "level": "B2"
+ },
+ {
+  "en": "corporate",
+  "vi": "thuộc tập đoàn; công ty",
+  "level": "B2"
+ },
+ {
+  "en": "correspond",
+  "vi": "tương ứng; trao đổi thư",
+  "level": "B2"
+ },
+ {
+  "en": "council",
+  "vi": "hội đồng",
+  "level": "B2"
+ },
+ {
+  "en": "counter",
+  "vi": "phản bác; quầy hàng",
+  "level": "B2"
+ },
+ {
+  "en": "coverage",
+  "vi": "sự đưa tin; phạm vi phủ",
+  "level": "B2"
+ },
+ {
+  "en": "crisis",
+  "vi": "cuộc khủng hoảng",
+  "level": "B2"
+ },
+ {
+  "en": "criteria",
+  "vi": "tiêu chí",
+  "level": "B2"
+ },
+ {
+  "en": "critic",
+  "vi": "nhà phê bình",
+  "level": "B2"
+ },
+ {
+  "en": "critical",
+  "vi": "then chốt; phê phán",
+  "level": "B2"
+ },
+ {
+  "en": "criticism",
+  "vi": "sự chỉ trích",
+  "level": "B2"
+ },
+ {
+  "en": "criticize",
+  "vi": "chỉ trích",
+  "level": "B2"
+ },
+ {
+  "en": "decade",
+  "vi": "thập kỷ",
+  "level": "B2"
+ },
+ {
+  "en": "decent",
+  "vi": "tử tế; khá tốt",
+  "level": "B2"
+ },
+ {
+  "en": "declare",
+  "vi": "tuyên bố",
+  "level": "B2"
+ },
+ {
+  "en": "defeat",
+  "vi": "đánh bại",
+  "level": "B2"
+ },
+ {
+  "en": "defence",
+  "vi": "sự phòng thủ; bảo vệ",
+  "level": "B2"
+ },
+ {
+  "en": "define",
+  "vi": "định nghĩa",
+  "level": "B2"
+ },
+ {
+  "en": "definite",
+  "vi": "chắc chắn; rõ ràng",
+  "level": "B2",
+  "ant": "indefinite"
+ },
+ {
+  "en": "delegate",
+  "vi": "đại biểu; ủy quyền",
+  "level": "B2"
+ },
+ {
+  "en": "delicate",
+  "vi": "tinh tế; mỏng manh",
+  "level": "B2"
+ },
+ {
+  "en": "deny",
+  "vi": "phủ nhận",
+  "level": "B2",
+  "ant": "admit"
+ },
+ {
+  "en": "departure",
+  "vi": "sự khởi hành",
+  "level": "B2",
+  "ant": "arrival"
+ },
+ {
+  "en": "deposit",
+  "vi": "tiền đặt cọc; gửi tiền",
+  "level": "B2"
+ },
+ {
+  "en": "depress",
+  "vi": "làm chán nản",
+  "level": "B2"
+ },
+ {
+  "en": "derive",
+  "vi": "bắt nguồn từ",
+  "level": "B2"
+ },
+ {
+  "en": "desperate",
+  "vi": "tuyệt vọng; liều lĩnh",
+  "level": "B2"
+ },
+ {
+  "en": "despite",
+  "vi": "mặc dù",
+  "level": "B2"
+ },
+ {
+  "en": "detect",
+  "vi": "phát hiện",
+  "level": "B2"
+ },
+ {
+  "en": "determine",
+  "vi": "xác định; quyết tâm",
+  "level": "B2"
+ },
+ {
+  "en": "device",
+  "vi": "thiết bị",
+  "level": "B2"
+ },
+ {
+  "en": "devote",
+  "vi": "cống hiến; dành hết",
+  "level": "B2"
+ },
+ {
+  "en": "dimension",
+  "vi": "kích thước; chiều hướng",
+  "level": "B2"
+ },
+ {
+  "en": "discipline",
+  "vi": "kỷ luật",
+  "level": "B2"
+ },
+ {
+  "en": "discount",
+  "vi": "giảm giá",
+  "level": "B2"
+ },
+ {
+  "en": "dismiss",
+  "vi": "sa thải; bác bỏ",
+  "level": "B2"
+ },
+ {
+  "en": "display",
+  "vi": "trưng bày; hiển thị",
+  "level": "B2"
+ },
+ {
+  "en": "distinct",
+  "vi": "khác biệt; rõ rệt",
+  "level": "B2"
+ }
+]
