@@ -1,0 +1,184 @@
+[
+ {
+  "nhom": "12 thì",
+  "ten": "Hiện tại đơn",
+  "cong_thuc": "S + V(s/es)",
+  "dung": "thói quen, sự thật",
+  "vi_du": "She works here."
+ },
+ {
+  "nhom": "12 thì",
+  "ten": "Hiện tại tiếp diễn",
+  "cong_thuc": "S + am/is/are + V-ing",
+  "dung": "đang diễn ra",
+  "vi_du": "I am studying now."
+ },
+ {
+  "nhom": "12 thì",
+  "ten": "Hiện tại hoàn thành",
+  "cong_thuc": "S + have/has + V3",
+  "dung": "đã xảy ra, còn liên quan hiện tại",
+  "vi_du": "I have seen it."
+ },
+ {
+  "nhom": "12 thì",
+  "ten": "Hiện tại hoàn thành tiếp diễn",
+  "cong_thuc": "S + have/has been + V-ing",
+  "dung": "kéo dài đến hiện tại",
+  "vi_du": "He has been waiting for an hour."
+ },
+ {
+  "nhom": "12 thì",
+  "ten": "Quá khứ đơn",
+  "cong_thuc": "S + V2/ed",
+  "dung": "đã kết thúc",
+  "vi_du": "We met yesterday."
+ },
+ {
+  "nhom": "12 thì",
+  "ten": "Quá khứ tiếp diễn",
+  "cong_thuc": "S + was/were + V-ing",
+  "dung": "đang diễn ra trong quá khứ",
+  "vi_du": "I was sleeping at 10."
+ },
+ {
+  "nhom": "12 thì",
+  "ten": "Quá khứ hoàn thành",
+  "cong_thuc": "S + had + V3",
+  "dung": "xảy ra trước một việc quá khứ",
+  "vi_du": "The train had left before I came."
+ },
+ {
+  "nhom": "12 thì",
+  "ten": "Quá khứ hoàn thành tiếp diễn",
+  "cong_thuc": "S + had been + V-ing",
+  "dung": "kéo dài trước một mốc quá khứ",
+  "vi_du": "She had been crying before he arrived."
+ },
+ {
+  "nhom": "12 thì",
+  "ten": "Tương lai đơn",
+  "cong_thuc": "S + will + V",
+  "dung": "quyết định tức thì, dự đoán",
+  "vi_du": "I will help you."
+ },
+ {
+  "nhom": "12 thì",
+  "ten": "Tương lai tiếp diễn",
+  "cong_thuc": "S + will be + V-ing",
+  "dung": "đang diễn ra trong tương lai",
+  "vi_du": "I will be working at 8."
+ },
+ {
+  "nhom": "12 thì",
+  "ten": "Tương lai hoàn thành",
+  "cong_thuc": "S + will have + V3",
+  "dung": "xong trước một mốc tương lai",
+  "vi_du": "I will have finished by Friday."
+ },
+ {
+  "nhom": "12 thì",
+  "ten": "Tương lai hoàn thành tiếp diễn",
+  "cong_thuc": "S + will have been + V-ing",
+  "dung": "kéo dài đến một mốc tương lai",
+  "vi_du": "By June I will have been living here for a year."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "Điều kiện loại 1",
+  "cong_thuc": "If + hiện tại đơn, will + V",
+  "dung": "có thể xảy ra",
+  "vi_du": "If it rains, I will stay home."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "Điều kiện loại 2",
+  "cong_thuc": "If + quá khứ đơn, would + V",
+  "dung": "không có thật ở hiện tại",
+  "vi_du": "If I were rich, I would travel."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "Điều kiện loại 3",
+  "cong_thuc": "If + had + V3, would have + V3",
+  "dung": "không có thật trong quá khứ",
+  "vi_du": "If I had studied, I would have passed."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "Câu bị động",
+  "cong_thuc": "S + be + V3 (+ by O)",
+  "dung": "nhấn mạnh đối tượng chịu tác động",
+  "vi_du": "The house was built in 1990."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "Câu tường thuật",
+  "cong_thuc": "S + said (that) + S + V (lùi thì)",
+  "dung": "thuật lại lời nói",
+  "vi_du": "He said he was tired."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "So sánh hơn",
+  "cong_thuc": "adj-er / more + adj + than",
+  "dung": "so hai đối tượng",
+  "vi_du": "She is taller than me."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "So sánh nhất",
+  "cong_thuc": "the + adj-est / most + adj",
+  "dung": "so từ ba đối tượng",
+  "vi_du": "It is the best film."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "Ước ở hiện tại",
+  "cong_thuc": "S + wish + S + V2",
+  "dung": "tiếc điều hiện tại",
+  "vi_du": "I wish I knew."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "Quá... đến nỗi không thể",
+  "cong_thuc": "too + adj + to V",
+  "dung": "mức độ",
+  "vi_du": "It is too hot to work."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "Đủ... để",
+  "cong_thuc": "adj + enough + to V",
+  "dung": "mức độ",
+  "vi_du": "He is old enough to drive."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "Quá... đến nỗi",
+  "cong_thuc": "so + adj + that / such + (a) + N + that",
+  "dung": "kết quả",
+  "vi_du": "It was so cold that we left."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "Đã từng quen",
+  "cong_thuc": "used to + V",
+  "dung": "thói quen đã bỏ",
+  "vi_du": "I used to smoke."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "Quen với",
+  "cong_thuc": "be/get used to + V-ing",
+  "dung": "đã hoặc đang quen",
+  "vi_du": "I am used to getting up early."
+ },
+ {
+  "nhom": "Cấu trúc phổ biến",
+  "ten": "Mệnh đề quan hệ",
+  "cong_thuc": "N + who/which/that + ...",
+  "dung": "bổ nghĩa cho danh từ",
+  "vi_du": "The man who called is my uncle."
+ }
+]

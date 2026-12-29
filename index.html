@@ -22,7 +22,7 @@ function next(){if(!bag.length)bag=mix(pool().slice());done=false;$('a').innerHT
 const w=bag.pop(),K=key(),all=(md()=='pv'?P:W).filter(x=>x[K]);$('q').textContent=K=='en'?w.vi:w.en+(K=='syn'?' (đồng nghĩa)':' (trái nghĩa)');
 const o=[w[K]];for(const x of mix(all.slice())){if(o.length>3)break;if(!o.includes(x[K])&&x.vi!=w.vi&&x[K]!=w.en)o.push(x[K])}
 mix(o).forEach(v=>{const b=document.createElement('button');b.className='o';b.textContent=v;b.dataset.ok=v===w[K]?1:'';
-b.onclick=()=>{if(done)return;done=true;total++;if(v===w[K])right++;else b.classList.add('no');$('a').querySelector('[data-ok="1"]').classList.add('ok');stat();if(K!='en'){const d={};W.forEach(x=>{d[x.en]=x.vi;if(x.syn_vi)d[x.syn]=x.syn_vi;if(x.ant_vi)d[x.ant]=x.ant_vi});
+b.onclick=()=>{if(done)return;done=true;total++;if(v===w[K])right++;else b.classList.add('no');$('a').querySelector('[data-ok="1"]').classList.add('ok');stat();say(w.en);log.unshift({en:w.en,vi:w.vi,ok:v===w[K]});if(K!='en'){const d={};W.forEach(x=>{d[x.en]=x.vi;if(x.syn_vi)d[x.syn]=x.syn_vi;if(x.ant_vi)d[x.ant]=x.ant_vi});
 $('q').textContent=`${w.en}: ${w.vi}`;$('a').querySelectorAll('button').forEach(c=>{if(d[c.textContent])c.textContent+=' – '+d[c.textContent]})}};$('a').append(b)});stat()}
 function reset(){bag=[];right=total=0;next()}
 $('n').onclick=next;$('l').onchange=$('t').onchange=()=>next&&(bag=[],right=total=0,next());
@@ -45,4 +45,13 @@ Promise.allSettled([get('tu_vung_viet_anh.json'),get('phrasal_verbs.json')]).the
 if(a.status=='fulfilled')W=a.value;if(b.status=='fulfilled')P=b.value;
 const bad=[a,b].some(r=>r.status!='fulfilled');
 info.textContent=`${W.length} từ · ${P.length} phrasal verb`+(bad?' (có file JSON không đọc được, hãy kiểm tra tên và cú pháp)':'');reset()});
+
+const log=[];
+function say(t){if(mute||!window.speechSynthesis)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=.9;speechSynthesis.speak(u)}
+const el=(tag,text,to)=>{const x=document.createElement(tag);x.textContent=text;to.append(x);return x};
+const main=document.querySelector('main'),bar=el('p','',main),box=el('div','',main);let open='';
+function show(v){open=open==v?'':v;box.innerHTML='';
+if(open=='log'||open=='bad'){const L=log.filter(r=>open=='log'||!r.ok);if(!L.length)el('p','Chưa có câu nào.',box);L.forEach(r=>{const b=el('button',`🔊 ${r.ok?'✅':'❌'} ${r.en} – ${r.vi}`,box);b.className='o';b.style.animation='none';b.onclick=()=>{const m0=mute;mute=false;say(r.en);mute=m0}})}
+if(open=='gr')fetch('cau_truc.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{if(open!='gr')return;box.innerHTML='';let g='';d.forEach(x=>{if(x.nhom!=g)el('h3',g=x.nhom,box);const t=el('details','',box);el('summary',x.ten,t);el('p',x.cong_thuc,t).style.fontWeight=700;el('p',`Dùng: ${x.dung}. Ví dụ: ${x.vi_du}`,t)})}).catch(()=>el('p','Không đọc được cau_truc.json',box))}
+[['Câu sai','bad'],['Đã làm','log'],['Ngữ pháp','gr']].forEach(([n,v])=>{const b=el('button',n,bar);b.onclick=()=>show(v);bar.append(' ')});
 </script></html>
