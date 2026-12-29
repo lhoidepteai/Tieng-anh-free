@@ -397,5 +397,131 @@
   "cong_thuc": "đọc câu hỏi trước, tìm từ khóa và cách diễn đạt đồng nghĩa",
   "dung": "bài đọc",
   "vi_du": "increase = rise"
+ },
+ {
+  "nhom": "Cấu trúc bổ sung",
+  "ten": "Điều kiện loại 0",
+  "cong_thuc": "If + hiện tại đơn, hiện tại đơn",
+  "dung": "sự thật hiển nhiên",
+  "vi_du": "If you heat ice, it melts."
+ },
+ {
+  "nhom": "Cấu trúc bổ sung",
+  "ten": "Điều kiện hỗn hợp",
+  "cong_thuc": "If + had + V3, would + V (now)",
+  "dung": "giả định quá khứ, kết quả hiện tại",
+  "vi_du": "If I had slept, I would be fine now."
+ },
+ {
+  "nhom": "Cấu trúc bổ sung",
+  "ten": "So sánh bằng",
+  "cong_thuc": "as + adj/adv + as; not so/as ... as",
+  "dung": "hai đối tượng ngang nhau",
+  "vi_du": "He is as tall as me."
+ },
+ {
+  "nhom": "Cấu trúc bổ sung",
+  "ten": "So sánh gấp lần",
+  "cong_thuc": "twice / three times + as + adj + as",
+  "dung": "gấp bao nhiêu lần",
+  "vi_du": "This is twice as big as that."
+ },
+ {
+  "nhom": "Cấu trúc bổ sung",
+  "ten": "Bị động với It is said",
+  "cong_thuc": "It is said that + S V = S + is said to V / to have V3",
+  "dung": "tường thuật ý kiến chung",
+  "vi_du": "He is said to be rich."
+ },
+ {
+  "nhom": "Cấu trúc bổ sung",
+  "ten": "Ước cho quá khứ",
+  "cong_thuc": "S + wish + S + had V3",
+  "dung": "tiếc việc đã qua",
+  "vi_du": "I wish I had studied."
+ },
+ {
+  "nhom": "Cấu trúc bổ sung",
+  "ten": "Ước cho tương lai",
+  "cong_thuc": "S + wish + S + would V",
+  "dung": "mong điều thay đổi",
+  "vi_du": "I wish it would stop raining."
+ },
+ {
+  "nhom": "Cấu trúc bổ sung",
+  "ten": "as if / as though",
+  "cong_thuc": "as if + quá khứ đơn / had V3",
+  "dung": "như thể (không có thật)",
+  "vi_du": "He talks as if he knew everything."
+ },
+ {
+  "nhom": "Cấu trúc bổ sung",
+  "ten": "It's time",
+  "cong_thuc": "It's (high) time + S + V2",
+  "dung": "đã đến lúc",
+  "vi_du": "It's time we left."
+ },
+ {
+  "nhom": "Cấu trúc bổ sung",
+  "ten": "would rather (hai chủ ngữ)",
+  "cong_thuc": "S1 + would rather + S2 + V2 / had V3",
+  "dung": "muốn người khác làm",
+  "vi_du": "I'd rather you stayed."
+ },
+ {
+  "nhom": "Từ nối",
+  "ten": "Tương phản",
+  "cong_thuc": "however, nevertheless, on the other hand, whereas",
+  "dung": "ý đối lập",
+  "vi_du": "It was late; however, we continued."
+ },
+ {
+  "nhom": "Từ nối",
+  "ten": "Kết quả",
+  "cong_thuc": "therefore, consequently, as a result, thus",
+  "dung": "hệ quả",
+  "vi_du": "He was ill; therefore, he stayed home."
+ },
+ {
+  "nhom": "Từ nối",
+  "ten": "Bổ sung",
+  "cong_thuc": "moreover, furthermore, in addition, besides",
+  "dung": "thêm ý",
+  "vi_du": "Moreover, it is cheap."
+ },
+ {
+  "nhom": "Từ nối",
+  "ten": "Ví dụ và kết luận",
+  "cong_thuc": "for example, for instance, in conclusion, overall",
+  "dung": "minh họa, tóm ý",
+  "vi_du": "Overall, the plan works."
+ },
+ {
+  "nhom": "Giới từ và collocation",
+  "ten": "Tính từ + giới từ",
+  "cong_thuc": "good at, interested in, afraid of, famous for, responsible for, different from",
+  "dung": "học theo cụm",
+  "vi_du": "She is good at maths."
+ },
+ {
+  "nhom": "Giới từ và collocation",
+  "ten": "Động từ + giới từ",
+  "cong_thuc": "depend on, belong to, apologise for, succeed in, concentrate on, consist of",
+  "dung": "học theo cụm",
+  "vi_du": "It depends on you."
+ },
+ {
+  "nhom": "Giới từ và collocation",
+  "ten": "make và do",
+  "cong_thuc": "make a decision/mistake/effort; do homework/housework/business",
+  "dung": "collocation",
+  "vi_du": "Do your homework."
+ },
+ {
+  "nhom": "Giới từ và collocation",
+  "ten": "take, have, pay",
+  "cong_thuc": "take a break/part in; have a look; pay attention to",
+  "dung": "collocation",
+  "vi_du": "Pay attention to the teacher."
  }
 ]
