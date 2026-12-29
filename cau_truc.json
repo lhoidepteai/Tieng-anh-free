@@ -180,5 +180,222 @@
   "cong_thuc": "N + who/which/that + ...",
   "dung": "bổ nghĩa cho danh từ",
   "vi_du": "The man who called is my uncle."
+ },
+ {
+  "nhom": "Động từ và hòa hợp",
+  "ten": "Modal verbs",
+  "cong_thuc": "can/must/should + V",
+  "dung": "khả năng, bắt buộc, khuyên",
+  "vi_du": "You should rest."
+ },
+ {
+  "nhom": "Động từ và hòa hợp",
+  "ten": "Modal hoàn thành",
+  "cong_thuc": "must/should/could + have + V3",
+  "dung": "suy đoán, tiếc nuối quá khứ",
+  "vi_du": "You should have called."
+ },
+ {
+  "nhom": "Động từ và hòa hợp",
+  "ten": "V-ing theo sau",
+  "cong_thuc": "enjoy/avoid/mind/suggest + V-ing",
+  "dung": "sau một số động từ",
+  "vi_du": "I enjoy reading."
+ },
+ {
+  "nhom": "Động từ và hòa hợp",
+  "ten": "To V theo sau",
+  "cong_thuc": "want/decide/hope/refuse + to V",
+  "dung": "sau một số động từ",
+  "vi_du": "She decided to stay."
+ },
+ {
+  "nhom": "Động từ và hòa hợp",
+  "ten": "Nguyên mẫu không to",
+  "cong_thuc": "make/let/had better/would rather + V",
+  "dung": "sai khiến, khuyên, thích",
+  "vi_du": "Let me help."
+ },
+ {
+  "nhom": "Động từ và hòa hợp",
+  "ten": "stop, remember, forget",
+  "cong_thuc": "+ to V (việc cần làm) / V-ing (việc đã làm)",
+  "dung": "nghĩa thay đổi",
+  "vi_du": "Remember to lock the door."
+ },
+ {
+  "nhom": "Động từ và hòa hợp",
+  "ten": "Hòa hợp chủ vị",
+  "cong_thuc": "each/every + N số ít + V số ít; a number of + V nhiều; the number of + V ít",
+  "dung": "chia động từ",
+  "vi_du": "The number of cars is rising."
+ },
+ {
+  "nhom": "Động từ và hòa hợp",
+  "ten": "Thể nhờ vả",
+  "cong_thuc": "have sth V3 / have sb V / get sb to V",
+  "dung": "nhờ người khác làm",
+  "vi_du": "I had my hair cut."
+ },
+ {
+  "nhom": "Mệnh đề",
+  "ten": "Liên từ nhượng bộ",
+  "cong_thuc": "although + S V = despite/in spite of + N/V-ing",
+  "dung": "tương phản",
+  "vi_du": "Despite the rain, we went."
+ },
+ {
+  "nhom": "Mệnh đề",
+  "ten": "Nguyên nhân",
+  "cong_thuc": "because + S V = because of/due to + N",
+  "dung": "lý do",
+  "vi_du": "We stayed because of the storm."
+ },
+ {
+  "nhom": "Mệnh đề",
+  "ten": "Mục đích",
+  "cong_thuc": "so that + S can/could V = to/in order to V",
+  "dung": "mục đích",
+  "vi_du": "I study to pass."
+ },
+ {
+  "nhom": "Mệnh đề",
+  "ten": "Mệnh đề thời gian",
+  "cong_thuc": "when/until/as soon as + hiện tại, will V",
+  "dung": "không dùng will sau liên từ",
+  "vi_du": "I will call when I arrive."
+ },
+ {
+  "nhom": "Mệnh đề",
+  "ten": "Rút gọn mệnh đề quan hệ",
+  "cong_thuc": "N + V-ing (chủ động) / V3 (bị động) / to V",
+  "dung": "sau the first, the only",
+  "vi_du": "The man standing there is my dad."
+ },
+ {
+  "nhom": "Mệnh đề",
+  "ten": "Rút gọn trạng ngữ",
+  "cong_thuc": "V-ing/V3/Having V3, S + V",
+  "dung": "cùng chủ ngữ",
+  "vi_du": "Having finished, he left."
+ },
+ {
+  "nhom": "Mệnh đề",
+  "ten": "Mệnh đề danh ngữ",
+  "cong_thuc": "that/what/whether + S V",
+  "dung": "làm chủ ngữ, tân ngữ",
+  "vi_du": "What he said is true."
+ },
+ {
+  "nhom": "Mệnh đề",
+  "ten": "Giả định",
+  "cong_thuc": "suggest/demand/it is essential that + S + (should) V",
+  "dung": "đề nghị, yêu cầu",
+  "vi_du": "I suggest that he go."
+ },
+ {
+  "nhom": "Nâng cao",
+  "ten": "Đảo ngữ phủ định",
+  "cong_thuc": "Never/Rarely/Not only + trợ động từ + S + V",
+  "dung": "nhấn mạnh",
+  "vi_du": "Never have I seen this."
+ },
+ {
+  "nhom": "Nâng cao",
+  "ten": "Đảo ngữ điều kiện",
+  "cong_thuc": "Should/Were/Had + S ..., ...",
+  "dung": "thay cho if",
+  "vi_du": "Had I known, I would have come."
+ },
+ {
+  "nhom": "Nâng cao",
+  "ten": "No sooner / Hardly",
+  "cong_thuc": "No sooner had S V3 than... / Hardly had S V3 when...",
+  "dung": "vừa... thì",
+  "vi_du": "No sooner had I sat than he rang."
+ },
+ {
+  "nhom": "Nâng cao",
+  "ten": "Câu chẻ",
+  "cong_thuc": "It is/was + X + that/who...",
+  "dung": "nhấn mạnh",
+  "vi_du": "It was Tom who broke it."
+ },
+ {
+  "nhom": "Nâng cao",
+  "ten": "So sánh kép",
+  "cong_thuc": "The + so sánh hơn..., the + so sánh hơn...",
+  "dung": "càng... càng",
+  "vi_du": "The more, the better."
+ },
+ {
+  "nhom": "Nâng cao",
+  "ten": "Câu hỏi đuôi",
+  "cong_thuc": "mệnh đề khẳng định, trợ động từ phủ định + S? (và ngược lại)",
+  "dung": "xác nhận",
+  "vi_du": "You are busy, aren't you?"
+ },
+ {
+  "nhom": "Từ loại và từ hạn định",
+  "ten": "Trật tự tính từ",
+  "cong_thuc": "ý kiến, kích cỡ, tuổi, hình dạng, màu, nguồn gốc, chất liệu",
+  "dung": "trước danh từ",
+  "vi_du": "a lovely small old Japanese box"
+ },
+ {
+  "nhom": "Từ loại và từ hạn định",
+  "ten": "Mạo từ",
+  "cong_thuc": "a/an: chưa xác định; the: đã xác định, duy nhất",
+  "dung": "trước danh từ",
+  "vi_du": "I saw a dog. The dog barked."
+ },
+ {
+  "nhom": "Từ loại và từ hạn định",
+  "ten": "Lượng từ",
+  "cong_thuc": "many/few + đếm được; much/little + không đếm được",
+  "dung": "chỉ số lượng",
+  "vi_du": "There is little water."
+ },
+ {
+  "nhom": "Từ loại và từ hạn định",
+  "ten": "other, another",
+  "cong_thuc": "another + N ít; other + N nhiều; the other: cái còn lại",
+  "dung": "chỉ cái khác",
+  "vi_du": "Give me another cup."
+ },
+ {
+  "nhom": "Từ loại và từ hạn định",
+  "ten": "Giới từ thời gian",
+  "cong_thuc": "at + giờ; on + ngày; in + tháng, năm",
+  "dung": "thời gian",
+  "vi_du": "on Monday"
+ },
+ {
+  "nhom": "Từ loại và từ hạn định",
+  "ten": "Cấu tạo từ",
+  "cong_thuc": "-tion/-ment là danh từ; -ive/-ful là tính từ; -ly thường là trạng từ",
+  "dung": "chọn từ loại",
+  "vi_du": "act, action, active, actively"
+ },
+ {
+  "nhom": "Kỹ năng làm đề",
+  "ten": "Điền từ",
+  "cong_thuc": "xác định từ loại, rồi xét collocation và nghĩa",
+  "dung": "quảng cáo, tờ rơi",
+  "vi_du": "make a decision"
+ },
+ {
+  "nhom": "Kỹ năng làm đề",
+  "ten": "Sắp xếp câu",
+  "cong_thuc": "tìm câu mở đầu, rồi theo từ nối và đại từ",
+  "dung": "hội thoại, thư, đoạn văn",
+  "vi_du": "First, Then, Finally"
+ },
+ {
+  "nhom": "Kỹ năng làm đề",
+  "ten": "Đọc hiểu",
+  "cong_thuc": "đọc câu hỏi trước, tìm từ khóa và cách diễn đạt đồng nghĩa",
+  "dung": "bài đọc",
+  "vi_du": "increase = rise"
  }
 ]
