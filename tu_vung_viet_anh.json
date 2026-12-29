@@ -249,21 +249,27 @@
   "vi": "to lớn",
   "level": "A1",
   "syn": "large",
-  "ant": "small"
+  "ant": "small",
+  "syn_vi": "lớn",
+  "ant_vi": "nhỏ"
  },
  {
   "en": "small",
   "vi": "nhỏ",
   "level": "A1",
   "syn": "little",
-  "ant": "big"
+  "ant": "big",
+  "syn_vi": "nhỏ bé",
+  "ant_vi": "to lớn"
  },
  {
   "en": "new",
   "vi": "mới",
   "level": "A1",
   "syn": "recent",
-  "ant": "old"
+  "ant": "old",
+  "syn_vi": "gần đây",
+  "ant_vi": "cũ"
  },
  {
   "en": "old",
@@ -275,7 +281,9 @@
   "vi": "tốt",
   "level": "A1",
   "syn": "fine",
-  "ant": "bad"
+  "ant": "bad",
+  "syn_vi": "ổn, tốt",
+  "ant_vi": "xấu; tệ"
  },
  {
   "en": "bad",
@@ -286,7 +294,8 @@
   "en": "hot",
   "vi": "nóng",
   "level": "A1",
-  "ant": "cold"
+  "ant": "cold",
+  "ant_vi": "lạnh"
  },
  {
   "en": "cold",
@@ -298,21 +307,27 @@
   "vi": "vui vẻ",
   "level": "A1",
   "syn": "glad",
-  "ant": "sad"
+  "ant": "sad",
+  "syn_vi": "vui mừng",
+  "ant_vi": "buồn"
  },
  {
   "en": "sad",
   "vi": "buồn",
   "level": "A1",
   "syn": "unhappy",
-  "ant": "happy"
+  "ant": "happy",
+  "syn_vi": "không vui",
+  "ant_vi": "vui vẻ"
  },
  {
   "en": "long",
   "vi": "dài",
   "level": "A1",
   "syn": "lengthy",
-  "ant": "short"
+  "ant": "short",
+  "syn_vi": "dài dòng",
+  "ant_vi": "ngắn"
  },
  {
   "en": "short",
@@ -379,7 +394,9 @@
   "vi": "mua",
   "level": "A1",
   "syn": "purchase",
-  "ant": "sell"
+  "ant": "sell",
+  "syn_vi": "mua",
+  "ant_vi": "bán"
  },
  {
   "en": "sell",
@@ -390,7 +407,8 @@
   "en": "open",
   "vi": "mở",
   "level": "A1",
-  "ant": "close"
+  "ant": "close",
+  "ant_vi": "đóng"
  },
  {
   "en": "close",
@@ -642,7 +660,9 @@
   "vi": "rẻ",
   "level": "A2",
   "syn": "inexpensive",
-  "ant": "expensive"
+  "ant": "expensive",
+  "syn_vi": "không đắt",
+  "ant_vi": "đắt"
  },
  {
   "en": "expensive",
@@ -654,7 +674,9 @@
   "vi": "yên tĩnh",
   "level": "A2",
   "syn": "silent",
-  "ant": "noisy"
+  "ant": "noisy",
+  "syn_vi": "im lặng",
+  "ant_vi": "ồn ào"
  },
  {
   "en": "noisy",
@@ -666,7 +688,9 @@
   "vi": "sạch sẽ",
   "level": "A2",
   "syn": "spotless",
-  "ant": "dirty"
+  "ant": "dirty",
+  "syn_vi": "sạch bong",
+  "ant_vi": "bẩn"
  },
  {
   "en": "dirty",
@@ -678,7 +702,9 @@
   "vi": "nặng",
   "level": "A2",
   "syn": "weighty",
-  "ant": "light"
+  "ant": "light",
+  "syn_vi": "nặng",
+  "ant_vi": "nhẹ"
  },
  {
   "en": "light",
@@ -690,7 +716,9 @@
   "vi": "nguy hiểm",
   "level": "A2",
   "syn": "risky",
-  "ant": "safe"
+  "ant": "safe",
+  "syn_vi": "rủi ro",
+  "ant_vi": "an toàn"
  },
  {
   "en": "safe",
@@ -722,7 +750,9 @@
   "vi": "tức giận",
   "level": "A2",
   "syn": "furious",
-  "ant": "calm"
+  "ant": "calm",
+  "syn_vi": "giận dữ",
+  "ant_vi": "bình tĩnh"
  },
  {
   "en": "afraid",
@@ -733,7 +763,8 @@
   "en": "borrow",
   "vi": "mượn",
   "level": "A2",
-  "ant": "lend"
+  "ant": "lend",
+  "ant_vi": "cho mượn"
  },
  {
   "en": "lend",
@@ -745,7 +776,9 @@
   "vi": "đến nơi",
   "level": "A2",
   "syn": "reach",
-  "ant": "leave"
+  "ant": "leave",
+  "syn_vi": "đến, đạt tới",
+  "ant_vi": "rời đi"
  },
  {
   "en": "leave",
@@ -767,14 +800,18 @@
   "vi": "lựa chọn",
   "level": "A2",
   "syn": "select",
-  "ant": "reject"
+  "ant": "reject",
+  "syn_vi": "chọn",
+  "ant_vi": "bác bỏ"
  },
  {
   "en": "remember",
   "vi": "nhớ",
   "level": "A2",
   "syn": "recall",
-  "ant": "forget"
+  "ant": "forget",
+  "syn_vi": "nhớ lại",
+  "ant_vi": "quên"
  },
  {
   "en": "forget",
@@ -806,7 +843,9 @@
   "vi": "sửa chữa",
   "level": "A2",
   "syn": "fix",
-  "ant": "damage"
+  "ant": "damage",
+  "syn_vi": "sửa",
+  "ant_vi": "làm hỏng"
  },
  {
   "en": "build",
@@ -838,7 +877,9 @@
   "vi": "cười",
   "level": "A2",
   "syn": "chuckle",
-  "ant": "cry"
+  "ant": "cry",
+  "syn_vi": "cười khúc khích",
+  "ant_vi": "khóc"
  },
  {
   "en": "cry",
@@ -860,7 +901,9 @@
   "vi": "lợi thế",
   "level": "B1",
   "syn": "benefit",
-  "ant": "drawback"
+  "ant": "drawback",
+  "syn_vi": "lợi ích",
+  "ant_vi": "hạn chế"
  },
  {
   "en": "advertisement",
@@ -1017,7 +1060,9 @@
   "vi": "thành công",
   "level": "B1",
   "syn": "triumph",
-  "ant": "failure"
+  "ant": "failure",
+  "syn_vi": "chiến thắng",
+  "ant_vi": "thất bại"
  },
  {
   "en": "technology",
@@ -1049,7 +1094,9 @@
   "vi": "hào phóng",
   "level": "B1",
   "syn": "charitable",
-  "ant": "mean"
+  "ant": "mean",
+  "syn_vi": "nhân ái",
+  "ant_vi": "keo kiệt"
  },
  {
   "en": "patient",
@@ -1061,7 +1108,9 @@
   "vi": "lịch sự",
   "level": "B1",
   "syn": "courteous",
-  "ant": "rude"
+  "ant": "rude",
+  "syn_vi": "lịch thiệp",
+  "ant_vi": "thô lỗ"
  },
  {
   "en": "rude",
@@ -1073,14 +1122,18 @@
   "vi": "đáng tin cậy",
   "level": "B1",
   "syn": "dependable",
-  "ant": "unreliable"
+  "ant": "unreliable",
+  "syn_vi": "đáng tin",
+  "ant_vi": "không đáng tin"
  },
  {
   "en": "ancient",
   "vi": "cổ xưa",
   "level": "B1",
   "syn": "antique",
-  "ant": "modern"
+  "ant": "modern",
+  "syn_vi": "cổ",
+  "ant_vi": "hiện đại"
  },
  {
   "en": "modern",
@@ -1092,7 +1145,9 @@
   "vi": "cần thiết",
   "level": "B1",
   "syn": "essential",
-  "ant": "optional"
+  "ant": "optional",
+  "syn_vi": "thiết yếu",
+  "ant_vi": "không bắt buộc"
  },
  {
   "en": "achieve",
@@ -1159,28 +1214,36 @@
   "vi": "tăng lên",
   "level": "B1",
   "syn": "rise",
-  "ant": "decrease"
+  "ant": "decrease",
+  "syn_vi": "tăng",
+  "ant_vi": "giảm"
  },
  {
   "en": "reduce",
   "vi": "giảm bớt",
   "level": "B1",
   "syn": "lessen",
-  "ant": "enlarge"
+  "ant": "enlarge",
+  "syn_vi": "làm giảm",
+  "ant_vi": "mở rộng"
  },
  {
   "en": "protect",
   "vi": "bảo vệ",
   "level": "B1",
   "syn": "defend",
-  "ant": "attack"
+  "ant": "attack",
+  "syn_vi": "bảo vệ",
+  "ant_vi": "tấn công"
  },
  {
   "en": "provide",
   "vi": "cung cấp",
   "level": "B1",
   "syn": "supply",
-  "ant": "withhold"
+  "ant": "withhold",
+  "syn_vi": "cung cấp",
+  "ant_vi": "giữ lại, không cho"
  },
  {
   "en": "recommend",
@@ -1192,7 +1255,9 @@
   "vi": "từ chối",
   "level": "B1",
   "syn": "decline",
-  "ant": "accept"
+  "ant": "accept",
+  "syn_vi": "từ chối, suy giảm",
+  "ant_vi": "chấp nhận"
  },
  {
   "en": "suggest",
@@ -1209,7 +1274,9 @@
   "vi": "từ bỏ",
   "level": "B2",
   "syn": "desert",
-  "ant": "retain"
+  "ant": "retain",
+  "syn_vi": "bỏ rơi",
+  "ant_vi": "giữ lại"
  },
  {
   "en": "accommodate",
@@ -1221,7 +1288,9 @@
   "vi": "chính xác",
   "level": "B2",
   "syn": "precise",
-  "ant": "inexact"
+  "ant": "inexact",
+  "syn_vi": "chính xác",
+  "ant_vi": "không chính xác"
  },
  {
   "en": "acknowledge",
@@ -1238,7 +1307,9 @@
   "vi": "đầy đủ, thỏa đáng",
   "level": "B2",
   "syn": "sufficient",
-  "ant": "insufficient"
+  "ant": "insufficient",
+  "syn_vi": "đủ",
+  "ant_vi": "không đủ"
  },
  {
   "en": "alternative",
@@ -1315,7 +1386,9 @@
   "vi": "phức tạp",
   "level": "B2",
   "syn": "complicated",
-  "ant": "simple"
+  "ant": "simple",
+  "syn_vi": "phức tạp",
+  "ant_vi": "đơn giản"
  },
  {
   "en": "concentrate",
@@ -1362,7 +1435,9 @@
   "vi": "then chốt",
   "level": "B2",
   "syn": "vital",
-  "ant": "trivial"
+  "ant": "trivial",
+  "syn_vi": "sống còn",
+  "ant_vi": "nhỏ nhặt"
  },
  {
   "en": "decline",
@@ -1394,14 +1469,18 @@
   "vi": "đa dạng",
   "level": "B2",
   "syn": "varied",
-  "ant": "uniform"
+  "ant": "uniform",
+  "syn_vi": "đa dạng",
+  "ant_vi": "đồng nhất"
  },
  {
   "en": "eliminate",
   "vi": "loại bỏ",
   "level": "B2",
   "syn": "remove",
-  "ant": "add"
+  "ant": "add",
+  "syn_vi": "loại bỏ",
+  "ant_vi": "thêm vào"
  },
  {
   "en": "emerge",
@@ -1418,7 +1497,9 @@
   "vi": "nâng cao",
   "level": "B2",
   "syn": "improve",
-  "ant": "worsen"
+  "ant": "worsen",
+  "syn_vi": "cải thiện",
+  "ant_vi": "làm xấu đi"
  },
  {
   "en": "estimate",
@@ -1445,7 +1526,9 @@
   "vi": "linh hoạt",
   "level": "B2",
   "syn": "adaptable",
-  "ant": "rigid"
+  "ant": "rigid",
+  "syn_vi": "dễ thích nghi",
+  "ant_vi": "cứng nhắc"
  },
  {
   "en": "fundamental",
@@ -1467,7 +1550,9 @@
   "vi": "do dự",
   "level": "B2",
   "syn": "waver",
-  "ant": "proceed"
+  "ant": "proceed",
+  "syn_vi": "lưỡng lự",
+  "ant_vi": "tiến hành"
  },
  {
   "en": "implement",
@@ -1529,7 +1614,9 @@
   "vi": "miễn cưỡng",
   "level": "B2",
   "syn": "unwilling",
-  "ant": "eager"
+  "ant": "eager",
+  "syn_vi": "không sẵn lòng",
+  "ant_vi": "háo hức"
  },
  {
   "en": "resolve",
@@ -1541,7 +1628,9 @@
   "vi": "quan trọng",
   "level": "B2",
   "syn": "notable",
-  "ant": "negligible"
+  "ant": "negligible",
+  "syn_vi": "đáng chú ý",
+  "ant_vi": "không đáng kể"
  },
  {
   "en": "sustainable",
@@ -1553,7 +1642,9 @@
   "vi": "kỹ lưỡng",
   "level": "B2",
   "syn": "meticulous",
-  "ant": "superficial"
+  "ant": "superficial",
+  "syn_vi": "tỉ mỉ",
+  "ant_vi": "hời hợt"
  },
  {
   "en": "tolerate",
@@ -1580,7 +1671,9 @@
   "vi": "dồi dào",
   "level": "C1",
   "syn": "plentiful",
-  "ant": "scarce"
+  "ant": "scarce",
+  "syn_vi": "dồi dào",
+  "ant_vi": "khan hiếm"
  },
  {
   "en": "accountability",
@@ -1592,7 +1685,9 @@
   "vi": "bất lợi",
   "level": "C1",
   "syn": "unfavourable",
-  "ant": "favourable"
+  "ant": "favourable",
+  "syn_vi": "bất lợi",
+  "ant_vi": "thuận lợi"
  },
  {
   "en": "advocate",
@@ -1609,7 +1704,9 @@
   "vi": "giàu có",
   "level": "C1",
   "syn": "wealthy",
-  "ant": "poor"
+  "ant": "poor",
+  "syn_vi": "giàu",
+  "ant_vi": "nghèo"
  },
  {
   "en": "aggravate",
@@ -1626,7 +1723,9 @@
   "vi": "mơ hồ",
   "level": "C1",
   "syn": "vague",
-  "ant": "explicit"
+  "ant": "explicit",
+  "syn_vi": "mơ hồ",
+  "ant_vi": "rõ ràng"
  },
  {
   "en": "amend",
@@ -1728,7 +1827,9 @@
   "vi": "ngắn gọn",
   "level": "C1",
   "syn": "brief",
-  "ant": "lengthy"
+  "ant": "lengthy",
+  "syn_vi": "ngắn gọn",
+  "ant_vi": "dài dòng"
  },
  {
   "en": "condemn",
@@ -1805,7 +1906,9 @@
   "vi": "có hại",
   "level": "C1",
   "syn": "harmful",
-  "ant": "beneficial"
+  "ant": "beneficial",
+  "syn_vi": "có hại",
+  "ant_vi": "có lợi"
  },
  {
   "en": "dilemma",
@@ -1887,7 +1990,9 @@
   "vi": "khả thi",
   "level": "C1",
   "syn": "practicable",
-  "ant": "impossible"
+  "ant": "impossible",
+  "syn_vi": "khả thi",
+  "ant_vi": "bất khả thi"
  },
  {
   "en": "fluctuate",
@@ -1909,7 +2014,9 @@
   "vi": "vô ích",
   "level": "C1",
   "syn": "pointless",
-  "ant": "fruitful"
+  "ant": "fruitful",
+  "syn_vi": "vô nghĩa",
+  "ant_vi": "có kết quả"
  },
  {
   "en": "hamper",
@@ -2016,7 +2123,9 @@
   "vi": "lỗi thời",
   "level": "C1",
   "syn": "outdated",
-  "ant": "current"
+  "ant": "current",
+  "syn_vi": "lỗi thời",
+  "ant_vi": "hiện hành"
  },
  {
   "en": "ominous",
@@ -2058,7 +2167,9 @@
   "vi": "phổ biến",
   "level": "C1",
   "syn": "widespread",
-  "ant": "rare"
+  "ant": "rare",
+  "syn_vi": "phổ biến",
+  "ant_vi": "hiếm"
  },
  {
   "en": "profound",
@@ -2075,7 +2186,9 @@
   "vi": "thận trọng",
   "level": "C1",
   "syn": "cautious",
-  "ant": "reckless"
+  "ant": "reckless",
+  "syn_vi": "thận trọng",
+  "ant_vi": "liều lĩnh"
  },
  {
   "en": "rebuke",
@@ -2102,7 +2215,9 @@
   "vi": "nghiêm ngặt",
   "level": "C1",
   "syn": "strict",
-  "ant": "lenient"
+  "ant": "lenient",
+  "syn_vi": "nghiêm khắc",
+  "ant_vi": "khoan dung"
  },
  {
   "en": "subsidy",
@@ -2134,7 +2249,9 @@
   "vi": "dễ biến động",
   "level": "C1",
   "syn": "unstable",
-  "ant": "stable"
+  "ant": "stable",
+  "syn_vi": "bất ổn",
+  "ant_vi": "ổn định"
  },
  {
   "en": "abate",
@@ -2196,14 +2313,18 @@
   "vi": "nhiệt thành",
   "level": "C2",
   "syn": "passionate",
-  "ant": "indifferent"
+  "ant": "indifferent",
+  "syn_vi": "say mê",
+  "ant_vi": "thờ ơ"
  },
  {
   "en": "arduous",
   "vi": "gian nan",
   "level": "C2",
   "syn": "strenuous",
-  "ant": "effortless"
+  "ant": "effortless",
+  "syn_vi": "vất vả",
+  "ant_vi": "dễ dàng"
  },
  {
   "en": "ascetic",
@@ -2220,7 +2341,9 @@
   "vi": "táo bạo",
   "level": "C2",
   "syn": "bold",
-  "ant": "timid"
+  "ant": "timid",
+  "syn_vi": "táo bạo",
+  "ant_vi": "nhút nhát"
  },
  {
   "en": "austere",
@@ -2232,14 +2355,18 @@
   "vi": "sáo rỗng",
   "level": "C2",
   "syn": "trite",
-  "ant": "original"
+  "ant": "original",
+  "syn_vi": "sáo mòn",
+  "ant_vi": "độc đáo"
  },
  {
   "en": "belligerent",
   "vi": "hiếu chiến",
   "level": "C2",
   "syn": "aggressive",
-  "ant": "peaceful"
+  "ant": "peaceful",
+  "syn_vi": "hung hăng",
+  "ant_vi": "hòa bình"
  },
  {
   "en": "bellwether",
@@ -2301,7 +2428,9 @@
   "vi": "phong phú, nhiều",
   "level": "C2",
   "syn": "ample",
-  "ant": "meagre"
+  "ant": "meagre",
+  "syn_vi": "dư dả",
+  "ant_vi": "ít ỏi"
  },
  {
   "en": "deference",
@@ -2368,7 +2497,9 @@
   "vi": "phù du",
   "level": "C2",
   "syn": "fleeting",
-  "ant": "permanent"
+  "ant": "permanent",
+  "syn_vi": "thoáng qua",
+  "ant_vi": "lâu dài"
  },
  {
   "en": "equanimity",
@@ -2385,7 +2516,9 @@
   "vi": "uyên bác",
   "level": "C2",
   "syn": "learned",
-  "ant": "ignorant"
+  "ant": "ignorant",
+  "syn_vi": "uyên bác",
+  "ant_vi": "thiếu hiểu biết"
  },
  {
   "en": "esoteric",
@@ -2417,7 +2550,9 @@
   "vi": "lắm lời",
   "level": "C2",
   "syn": "talkative",
-  "ant": "reticent"
+  "ant": "reticent",
+  "syn_vi": "nói nhiều",
+  "ant_vi": "kín tiếng"
  },
  {
   "en": "gregarious",
@@ -2459,7 +2594,9 @@
   "vi": "lười biếng",
   "level": "C2",
   "syn": "idle",
-  "ant": "industrious"
+  "ant": "industrious",
+  "syn_vi": "lười nhác",
+  "ant_vi": "cần cù"
  },
  {
   "en": "ineffable",
@@ -2491,7 +2628,9 @@
   "vi": "kiệm lời",
   "level": "C2",
   "syn": "terse",
-  "ant": "wordy"
+  "ant": "wordy",
+  "syn_vi": "cộc lốc",
+  "ant_vi": "dài dòng"
  },
  {
   "en": "loquacious",
@@ -2508,7 +2647,9 @@
   "vi": "dối trá",
   "level": "C2",
   "syn": "deceitful",
-  "ant": "truthful"
+  "ant": "truthful",
+  "syn_vi": "gian dối",
+  "ant_vi": "trung thực"
  },
  {
   "en": "mercurial",
@@ -2530,7 +2671,9 @@
   "vi": "ngoan cố",
   "level": "C2",
   "syn": "stubborn",
-  "ant": "amenable"
+  "ant": "amenable",
+  "syn_vi": "bướng bỉnh",
+  "ant_vi": "dễ bảo"
  },
  {
   "en": "obfuscate",
@@ -2557,7 +2700,9 @@
   "vi": "sự khan hiếm",
   "level": "C2",
   "syn": "dearth",
-  "ant": "abundance"
+  "ant": "abundance",
+  "syn_vi": "sự thiếu",
+  "ant_vi": "sự dồi dào"
  },
  {
   "en": "perfunctory",
@@ -2624,7 +2769,9 @@
   "vi": "lạc quan",
   "level": "C2",
   "syn": "optimistic",
-  "ant": "pessimistic"
+  "ant": "pessimistic",
+  "syn_vi": "lạc quan",
+  "ant_vi": "bi quan"
  },
  {
   "en": "solicitous",
@@ -2641,14 +2788,18 @@
   "vi": "lầm lì",
   "level": "C2",
   "syn": "reserved",
-  "ant": "chatty"
+  "ant": "chatty",
+  "syn_vi": "dè dặt",
+  "ant_vi": "hay chuyện"
  },
  {
   "en": "ubiquitous",
   "vi": "có mặt khắp nơi",
   "level": "C2",
   "syn": "omnipresent",
-  "ant": "scarce"
+  "ant": "scarce",
+  "syn_vi": "có khắp nơi",
+  "ant_vi": "khan hiếm"
  },
  {
   "en": "vacillate",
@@ -2679,19 +2830,22 @@
   "en": "ability",
   "vi": "khả năng",
   "level": "B1",
-  "syn": "capability"
+  "syn": "capability",
+  "syn_vi": "khả năng"
  },
  {
   "en": "absent",
   "vi": "vắng mặt",
   "level": "B1",
-  "ant": "present"
+  "ant": "present",
+  "ant_vi": "hiện tại"
  },
  {
   "en": "accept",
   "vi": "chấp nhận",
   "level": "B1",
-  "ant": "refuse"
+  "ant": "refuse",
+  "ant_vi": "từ chối"
  },
  {
   "en": "access",
@@ -2712,7 +2866,8 @@
   "en": "active",
   "vi": "năng động; chủ động",
   "level": "B1",
-  "ant": "passive"
+  "ant": "passive",
+  "ant_vi": "bị động"
  },
  {
   "en": "activity",
@@ -2723,7 +2878,8 @@
   "en": "add",
   "vi": "thêm vào",
   "level": "B1",
-  "ant": "remove"
+  "ant": "remove",
+  "ant_vi": "loại bỏ"
  },
  {
   "en": "address",
@@ -2749,14 +2905,17 @@
   "en": "agree",
   "vi": "đồng ý",
   "level": "B1",
-  "ant": "disagree"
+  "ant": "disagree",
+  "ant_vi": "không đồng ý"
  },
  {
   "en": "allow",
   "vi": "cho phép",
   "level": "B1",
   "syn": "permit",
-  "ant": "forbid"
+  "ant": "forbid",
+  "syn_vi": "cho phép",
+  "ant_vi": "cấm"
  },
  {
   "en": "almost",
@@ -2792,7 +2951,8 @@
   "en": "appear",
   "vi": "xuất hiện",
   "level": "B1",
-  "ant": "disappear"
+  "ant": "disappear",
+  "ant_vi": "biến mất"
  },
  {
   "en": "apply",
@@ -2823,7 +2983,8 @@
   "en": "asleep",
   "vi": "đang ngủ",
   "level": "B1",
-  "ant": "awake"
+  "ant": "awake",
+  "ant_vi": "tỉnh táo; đang thức"
  },
  {
   "en": "attend",
@@ -2849,7 +3010,8 @@
   "en": "awake",
   "vi": "tỉnh táo; đang thức",
   "level": "B1",
-  "ant": "asleep"
+  "ant": "asleep",
+  "ant_vi": "đang ngủ"
  },
  {
   "en": "background",
@@ -2935,7 +3097,8 @@
   "en": "brave",
   "vi": "dũng cảm",
   "level": "B1",
-  "ant": "cowardly"
+  "ant": "cowardly",
+  "ant_vi": "hèn nhát"
  },
  {
   "en": "breathe",
@@ -2951,7 +3114,8 @@
   "en": "bright",
   "vi": "tươi sáng; thông minh",
   "level": "B1",
-  "ant": "dark"
+  "ant": "dark",
+  "ant_vi": "tối"
  },
  {
   "en": "brilliant",
@@ -2972,7 +3136,8 @@
   "en": "calm",
   "vi": "bình tĩnh",
   "level": "B1",
-  "ant": "nervous"
+  "ant": "nervous",
+  "ant_vi": "lo lắng"
  },
  {
   "en": "cancel",
@@ -2988,7 +3153,8 @@
   "en": "careful",
   "vi": "cẩn thận",
   "level": "B1",
-  "ant": "careless"
+  "ant": "careless",
+  "ant_vi": "bất cẩn"
  },
  {
   "en": "cause",
@@ -3009,7 +3175,8 @@
   "en": "certain",
   "vi": "chắc chắn",
   "level": "B1",
-  "ant": "uncertain"
+  "ant": "uncertain",
+  "ant_vi": "không chắc chắn"
  },
  {
   "en": "chance",
@@ -3055,7 +3222,8 @@
   "en": "clear",
   "vi": "rõ ràng",
   "level": "B1",
-  "ant": "unclear"
+  "ant": "unclear",
+  "ant_vi": "không rõ"
  },
  {
   "en": "clever",
@@ -3101,7 +3269,8 @@
   "en": "common",
   "vi": "phổ biến; chung",
   "level": "B1",
-  "ant": "rare"
+  "ant": "rare",
+  "ant_vi": "hiếm"
  },
  {
   "en": "communicate",
@@ -3117,7 +3286,8 @@
   "en": "complete",
   "vi": "hoàn thành; đầy đủ",
   "level": "B1",
-  "ant": "incomplete"
+  "ant": "incomplete",
+  "ant_vi": "chưa hoàn chỉnh"
  },
  {
   "en": "condition",
@@ -3133,7 +3303,8 @@
   "en": "connect",
   "vi": "kết nối",
   "level": "B1",
-  "ant": "disconnect"
+  "ant": "disconnect",
+  "ant_vi": "ngắt kết nối"
  },
  {
   "en": "contact",
@@ -3149,7 +3320,8 @@
   "en": "continue",
   "vi": "tiếp tục",
   "level": "B1",
-  "ant": "stop"
+  "ant": "stop",
+  "ant_vi": "dừng lại"
  },
  {
   "en": "control",
@@ -3170,7 +3342,8 @@
   "en": "correct",
   "vi": "chính xác; sửa đúng",
   "level": "B1",
-  "ant": "incorrect"
+  "ant": "incorrect",
+  "ant_vi": "sai"
  },
  {
   "en": "cost",
@@ -3226,7 +3399,8 @@
   "en": "cruel",
   "vi": "tàn nhẫn",
   "level": "B1",
-  "ant": "kind"
+  "ant": "kind",
+  "ant_vi": "tử tế"
  },
  {
   "en": "daily",
@@ -3242,7 +3416,8 @@
   "en": "deep",
   "vi": "sâu",
   "level": "B1",
-  "ant": "shallow"
+  "ant": "shallow",
+  "ant_vi": "nông"
  },
  {
   "en": "degree",
@@ -3279,13 +3454,16 @@
   "vi": "tuyệt đối",
   "level": "B2",
   "syn": "total",
-  "ant": "partial"
+  "ant": "partial",
+  "syn_vi": "toàn bộ",
+  "ant_vi": "một phần"
  },
  {
   "en": "abstract",
   "vi": "trừu tượng",
   "level": "B2",
-  "ant": "concrete"
+  "ant": "concrete",
+  "ant_vi": "cụ thể; bê tông"
  },
  {
   "en": "academic",
@@ -3296,7 +3474,8 @@
   "en": "adapt",
   "vi": "thích nghi",
   "level": "B2",
-  "syn": "adjust"
+  "syn": "adjust",
+  "syn_vi": "điều chỉnh"
  },
  {
   "en": "addition",
@@ -3347,13 +3526,15 @@
   "en": "alter",
   "vi": "thay đổi",
   "level": "B2",
-  "syn": "modify"
+  "syn": "modify",
+  "syn_vi": "sửa đổi"
  },
  {
   "en": "annual",
   "vi": "hằng năm",
   "level": "B2",
-  "syn": "yearly"
+  "syn": "yearly",
+  "syn_vi": "hằng năm"
  },
  {
   "en": "anxiety",
@@ -3364,7 +3545,8 @@
   "en": "apparent",
   "vi": "rõ ràng; hiển nhiên",
   "level": "B2",
-  "syn": "obvious"
+  "syn": "obvious",
+  "syn_vi": "hiển nhiên"
  },
  {
   "en": "appeal",
@@ -3380,7 +3562,8 @@
   "en": "approve",
   "vi": "phê duyệt; tán thành",
   "level": "B2",
-  "ant": "disapprove"
+  "ant": "disapprove",
+  "ant_vi": "không tán thành"
  },
  {
   "en": "arise",
@@ -3391,7 +3574,8 @@
   "en": "artificial",
   "vi": "nhân tạo",
   "level": "B2",
-  "ant": "natural"
+  "ant": "natural",
+  "ant_vi": "tự nhiên"
  },
  {
   "en": "aspect",
@@ -3402,7 +3586,8 @@
   "en": "assist",
   "vi": "hỗ trợ",
   "level": "B2",
-  "syn": "help"
+  "syn": "help",
+  "syn_vi": "giúp đỡ"
  },
  {
   "en": "associate",
@@ -3423,13 +3608,15 @@
   "en": "attach",
   "vi": "đính kèm; gắn vào",
   "level": "B2",
-  "ant": "detach"
+  "ant": "detach",
+  "ant_vi": "tách ra"
  },
  {
   "en": "attempt",
   "vi": "nỗ lực; thử",
   "level": "B2",
-  "syn": "try"
+  "syn": "try",
+  "syn_vi": "cố gắng"
  },
  {
   "en": "authorities",
@@ -3440,19 +3627,22 @@
   "en": "automatic",
   "vi": "tự động",
   "level": "B2",
-  "ant": "manual"
+  "ant": "manual",
+  "ant_vi": "thủ công"
  },
  {
   "en": "aware",
   "vi": "nhận thức được",
   "level": "B2",
-  "ant": "unaware"
+  "ant": "unaware",
+  "ant_vi": "không hay biết"
  },
  {
   "en": "barely",
   "vi": "hầu như không",
   "level": "B2",
-  "syn": "hardly"
+  "syn": "hardly",
+  "syn_vi": "hầu như không"
  },
  {
   "en": "behalf",
@@ -3493,7 +3683,8 @@
   "en": "capable",
   "vi": "có năng lực",
   "level": "B2",
-  "ant": "incapable"
+  "ant": "incapable",
+  "ant_vi": "không có khả năng"
  },
  {
   "en": "capture",
@@ -3509,13 +3700,15 @@
   "en": "cautious",
   "vi": "thận trọng",
   "level": "B2",
-  "ant": "reckless"
+  "ant": "reckless",
+  "ant_vi": "liều lĩnh"
  },
  {
   "en": "cease",
   "vi": "ngừng; chấm dứt",
   "level": "B2",
-  "syn": "stop"
+  "syn": "stop",
+  "syn_vi": "dừng lại"
  },
  {
   "en": "characteristic",
@@ -3551,7 +3744,8 @@
   "en": "combine",
   "vi": "kết hợp",
   "level": "B2",
-  "ant": "separate"
+  "ant": "separate",
+  "ant_vi": "tách biệt"
  },
  {
   "en": "command",
@@ -3582,7 +3776,8 @@
   "en": "complicated",
   "vi": "phức tạp",
   "level": "B2",
-  "ant": "simple"
+  "ant": "simple",
+  "ant_vi": "đơn giản"
  },
  {
   "en": "component",
@@ -3613,7 +3808,8 @@
   "en": "concrete",
   "vi": "cụ thể; bê tông",
   "level": "B2",
-  "ant": "abstract"
+  "ant": "abstract",
+  "ant_vi": "trừu tượng"
  },
  {
   "en": "conduct",
@@ -3639,7 +3835,8 @@
   "en": "conscious",
   "vi": "có ý thức; tỉnh táo",
   "level": "B2",
-  "ant": "unconscious"
+  "ant": "unconscious",
+  "ant_vi": "bất tỉnh"
  },
  {
   "en": "conservative",
@@ -3685,7 +3882,8 @@
   "en": "convenient",
   "vi": "thuận tiện",
   "level": "B2",
-  "ant": "inconvenient"
+  "ant": "inconvenient",
+  "ant_vi": "bất tiện"
  },
  {
   "en": "convention",
@@ -3791,7 +3989,8 @@
   "en": "definite",
   "vi": "chắc chắn; rõ ràng",
   "level": "B2",
-  "ant": "indefinite"
+  "ant": "indefinite",
+  "ant_vi": "không xác định"
  },
  {
   "en": "delegate",
@@ -3807,13 +4006,15 @@
   "en": "deny",
   "vi": "phủ nhận",
   "level": "B2",
-  "ant": "admit"
+  "ant": "admit",
+  "ant_vi": "thừa nhận"
  },
  {
   "en": "departure",
   "vi": "sự khởi hành",
   "level": "B2",
-  "ant": "arrival"
+  "ant": "arrival",
+  "ant_vi": "sự đến"
  },
  {
   "en": "deposit",
